@@ -1,0 +1,3113 @@
+// 由 tools/excel_to_data.py 自動產生。請修改 Excel 或 tools/config.json 後重新轉檔，不要手動編輯。
+window.KTRIP_DATA = {
+ "version": 1,
+ "categories": [
+  {
+   "id": "variety",
+   "name": "團綜／節目拍攝地",
+   "short": "團綜節目",
+   "desc": "團體綜藝、YouTube 企劃、外景節目與其他節目的拍攝地",
+   "why": "偶像在節目或企劃中實際到訪、拍攝的地方，可以走一遍節目裡的路線。"
+  },
+  {
+   "id": "mv",
+   "name": "MV／影像拍攝地",
+   "short": "MV 影像",
+   "desc": "音樂錄影帶、預告片、概念影片與其他官方影像的拍攝地",
+   "why": "出現在 MV 或官方影像裡的場景，可以拍出同一個畫面。"
+  },
+  {
+   "id": "same",
+   "name": "偶像同款地點",
+   "short": "偶像同款",
+   "desc": "成員 SNS 照片、公開推薦、造訪或打卡過的店家與景點",
+   "why": "成員分享、推薦或去過的地方，可以吃同一家店、拍同款照片。"
+  },
+  {
+   "id": "official",
+   "name": "官方相關地點",
+   "short": "官方地點",
+   "desc": "經紀公司、官方商店、演唱會場館、快閃店與展覽",
+   "why": "和團體或經紀公司直接相關的官方地點。"
+  }
+ ],
+ "areas": [
+  "首爾",
+  "京畿道",
+  "江原道",
+  "忠清南道",
+  "慶尚南道",
+  "全羅南道",
+  "釜山",
+  "濟州"
+ ],
+ "groups": [
+  {
+   "id": "rescene",
+   "name": "RESCENE",
+   "order": 1,
+   "count": 13,
+   "members": []
+  },
+  {
+   "id": "seventeen",
+   "name": "SEVENTEEN",
+   "order": 2,
+   "count": 10,
+   "members": []
+  },
+  {
+   "id": "aespa",
+   "name": "aespa",
+   "order": 3,
+   "count": 13,
+   "members": []
+  },
+  {
+   "id": "tws",
+   "name": "TWS",
+   "order": 4,
+   "count": 4,
+   "members": []
+  },
+  {
+   "id": "nmixx",
+   "name": "NMIXX",
+   "order": 5,
+   "count": 2,
+   "members": []
+  },
+  {
+   "id": "day6",
+   "name": "DAY6",
+   "order": 6,
+   "count": 4,
+   "members": []
+  },
+  {
+   "id": "bts",
+   "name": "BTS",
+   "order": 7,
+   "count": 14,
+   "members": []
+  },
+  {
+   "id": "itzy",
+   "name": "ITZY",
+   "order": 8,
+   "count": 1,
+   "members": []
+  },
+  {
+   "id": "ive",
+   "name": "IVE",
+   "order": 9,
+   "count": 3,
+   "members": []
+  }
+ ],
+ "spots": [
+  {
+   "id": "sebb2373c",
+   "nameZh": "德浦海水浴場",
+   "nameKo": "덕포해수욕장",
+   "region": "巨濟市 德浦洞",
+   "area": "慶尚南道",
+   "cost": "0",
+   "addressKo": "",
+   "kakaoUrl": "",
+   "loc": {
+    "city": "거제시",
+    "district": "",
+    "approx": true
+   },
+   "kakaoValid": null,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "rescene",
+     "type": "拍攝地",
+     "note": "",
+     "source": "",
+     "cost": "0",
+     "categories": [
+      "mv"
+     ],
+     "typePending": true,
+     "relation": "Excel 只寫「拍攝地」，尚未確認是 MV 還是節目",
+     "row": 2
+    }
+   ],
+   "rows": [
+    2
+   ],
+   "flags": [
+    "類型待確認"
+   ],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "mv"
+   ],
+   "groups": [
+    "rescene"
+   ]
+  },
+  {
+   "id": "s25532f22",
+   "nameZh": "Moraeseong Bunsik Pocha",
+   "nameKo": "모래성분식포차",
+   "region": "巨濟市 德浦5街",
+   "area": "慶尚南道",
+   "cost": "依餐點計價",
+   "addressKo": "경남 거제시 덕포5길 32-1 103호",
+   "kakaoUrl": "https://place.map.kakao.com/1472114130",
+   "loc": {
+    "city": "거제시",
+    "district": "",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "rescene",
+     "type": "餐廳",
+     "note": "",
+     "source": "",
+     "cost": "依餐點計價",
+     "categories": [
+      "same"
+     ],
+     "typePending": true,
+     "relation": "Excel 只寫「餐廳」，與偶像的關聯待確認",
+     "row": 3
+    }
+   ],
+   "rows": [
+    3
+   ],
+   "flags": [
+    "類型待確認"
+   ],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "rescene"
+   ]
+  },
+  {
+   "id": "sceebad28",
+   "nameZh": "巨濟植物園",
+   "nameKo": "거제식물원 정글돔",
+   "region": "巨濟市 巨濟面",
+   "area": "慶尚南道",
+   "cost": "",
+   "addressKo": "경남 거제시 거제남서로 3595",
+   "kakaoUrl": "https://place.map.kakao.com/1330723003",
+   "loc": {
+    "city": "거제시",
+    "district": "",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "rescene",
+     "type": "拍攝地",
+     "note": "",
+     "source": "",
+     "cost": "",
+     "categories": [
+      "mv"
+     ],
+     "typePending": true,
+     "relation": "Excel 只寫「拍攝地」，尚未確認是 MV 還是節目",
+     "row": 4
+    }
+   ],
+   "rows": [
+    4
+   ],
+   "flags": [
+    "類型待確認"
+   ],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "mv"
+   ],
+   "groups": [
+    "rescene"
+   ]
+  },
+  {
+   "id": "sbd12ae3a",
+   "nameZh": "海金剛",
+   "nameKo": "해금강",
+   "region": "巨濟市 南部面",
+   "area": "慶尚南道",
+   "cost": "",
+   "addressKo": "",
+   "kakaoUrl": "",
+   "loc": {
+    "city": "거제시",
+    "district": "",
+    "approx": true
+   },
+   "kakaoValid": null,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "rescene",
+     "type": "拍攝地",
+     "note": "",
+     "source": "",
+     "cost": "",
+     "categories": [
+      "mv"
+     ],
+     "typePending": true,
+     "relation": "Excel 只寫「拍攝地」，尚未確認是 MV 還是節目",
+     "row": 5
+    }
+   ],
+   "rows": [
+    5
+   ],
+   "flags": [
+    "類型待確認"
+   ],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "mv"
+   ],
+   "groups": [
+    "rescene"
+   ]
+  },
+  {
+   "id": "sf0446d00",
+   "nameZh": "巨濟全景纜車",
+   "nameKo": "거제 파노라마 케이블카",
+   "region": "巨濟市 東部面",
+   "area": "慶尚南道",
+   "cost": "",
+   "addressKo": "",
+   "kakaoUrl": "",
+   "loc": {
+    "city": "거제시",
+    "district": "",
+    "approx": true
+   },
+   "kakaoValid": null,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "rescene",
+     "type": "拍攝地",
+     "note": "",
+     "source": "",
+     "cost": "",
+     "categories": [
+      "mv"
+     ],
+     "typePending": true,
+     "relation": "Excel 只寫「拍攝地」，尚未確認是 MV 還是節目",
+     "row": 6
+    }
+   ],
+   "rows": [
+    6
+   ],
+   "flags": [
+    "類型待確認"
+   ],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "mv"
+   ],
+   "groups": [
+    "rescene"
+   ]
+  },
+  {
+   "id": "s2c13360a",
+   "nameZh": "東部水庫",
+   "nameKo": "동부저수지",
+   "region": "巨濟市 東部面",
+   "area": "慶尚南道",
+   "cost": "0",
+   "addressKo": "",
+   "kakaoUrl": "",
+   "loc": {
+    "city": "거제시",
+    "district": "",
+    "approx": true
+   },
+   "kakaoValid": null,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "rescene",
+     "type": "拍攝地",
+     "note": "",
+     "source": "",
+     "cost": "0",
+     "categories": [
+      "mv"
+     ],
+     "typePending": true,
+     "relation": "Excel 只寫「拍攝地」，尚未確認是 MV 還是節目",
+     "row": 7
+    }
+   ],
+   "rows": [
+    7
+   ],
+   "flags": [
+    "類型待確認"
+   ],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "mv"
+   ],
+   "groups": [
+    "rescene"
+   ]
+  },
+  {
+   "id": "s6fee48a4",
+   "nameZh": "Maemi Castle",
+   "nameKo": "매미성",
+   "region": "巨濟市 長木面",
+   "area": "慶尚南道",
+   "cost": "0",
+   "addressKo": "",
+   "kakaoUrl": "",
+   "loc": {
+    "city": "거제시",
+    "district": "",
+    "approx": true
+   },
+   "kakaoValid": null,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "rescene",
+     "type": "拍攝地",
+     "note": "",
+     "source": "",
+     "cost": "0",
+     "categories": [
+      "mv"
+     ],
+     "typePending": true,
+     "relation": "Excel 只寫「拍攝地」，尚未確認是 MV 還是節目",
+     "row": 8
+    }
+   ],
+   "rows": [
+    8
+   ],
+   "flags": [
+    "類型待確認"
+   ],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "mv"
+   ],
+   "groups": [
+    "rescene"
+   ]
+  },
+  {
+   "id": "s49a2e22c",
+   "nameZh": "順天灣濕地",
+   "nameKo": "순천만습지",
+   "region": "全羅南道順天市",
+   "area": "全羅南道",
+   "cost": "成人約 10,000 韓元、青少年／軍人約 7,000 韓元、兒童約 5,000 韓元",
+   "addressKo": "南韓 Suncheon-si, Suncheonman-gil, 513-25 전남광주통합특별시（전라남도 순천시 순천만길 513-25）",
+   "kakaoUrl": "",
+   "loc": {
+    "city": "순천시",
+    "district": "",
+    "approx": false
+   },
+   "kakaoValid": null,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "rescene",
+     "type": "MV 拍攝地",
+     "note": "",
+     "source": "",
+     "cost": "成人約 10,000 韓元、青少年／軍人約 7,000 韓元、兒童約 5,000 韓元",
+     "categories": [
+      "mv"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 9
+    }
+   ],
+   "rows": [
+    9
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "mv"
+   ],
+   "groups": [
+    "rescene"
+   ]
+  },
+  {
+   "id": "sddebcb03",
+   "nameZh": "Suwon Traditional Culture Center",
+   "nameKo": "수원전통문화관",
+   "region": "水原市 行宮洞一帶",
+   "area": "京畿道",
+   "cost": "",
+   "addressKo": "",
+   "kakaoUrl": "",
+   "loc": {
+    "city": "수원시",
+    "district": "",
+    "approx": true
+   },
+   "kakaoValid": null,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "rescene",
+     "type": "拍攝地",
+     "note": "",
+     "source": "",
+     "cost": "",
+     "categories": [
+      "mv"
+     ],
+     "typePending": true,
+     "relation": "Excel 只寫「拍攝地」，尚未確認是 MV 還是節目",
+     "row": 10
+    }
+   ],
+   "rows": [
+    10
+   ],
+   "flags": [
+    "類型待確認"
+   ],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "mv"
+   ],
+   "groups": [
+    "rescene"
+   ]
+  },
+  {
+   "id": "s5576840c",
+   "nameZh": "The MUZE娛樂",
+   "nameKo": "",
+   "region": "",
+   "area": "",
+   "cost": "0",
+   "addressKo": "",
+   "kakaoUrl": "",
+   "loc": null,
+   "kakaoValid": null,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "rescene",
+     "type": "公司",
+     "note": "",
+     "source": "",
+     "cost": "0",
+     "categories": [
+      "official"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 11
+    }
+   ],
+   "rows": [
+    11
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "official"
+   ],
+   "groups": [
+    "rescene"
+   ]
+  },
+  {
+   "id": "s84ed3ecd",
+   "nameZh": "天長地久咖啡廳",
+   "nameKo": "",
+   "region": "",
+   "area": "",
+   "cost": "",
+   "addressKo": "",
+   "kakaoUrl": "",
+   "loc": null,
+   "kakaoValid": null,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "rescene",
+     "type": "拍攝地",
+     "note": "",
+     "source": "",
+     "cost": "",
+     "categories": [
+      "mv"
+     ],
+     "typePending": true,
+     "relation": "Excel 只寫「拍攝地」，尚未確認是 MV 還是節目",
+     "row": 12
+    }
+   ],
+   "rows": [
+    12
+   ],
+   "flags": [
+    "類型待確認"
+   ],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "mv"
+   ],
+   "groups": [
+    "rescene"
+   ]
+  },
+  {
+   "id": "s505f118a",
+   "nameZh": "1209咖啡廳",
+   "nameKo": "",
+   "region": "",
+   "area": "",
+   "cost": "",
+   "addressKo": "",
+   "kakaoUrl": "",
+   "loc": null,
+   "kakaoValid": null,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "rescene",
+     "type": "拍攝地",
+     "note": "",
+     "source": "",
+     "cost": "",
+     "categories": [
+      "mv"
+     ],
+     "typePending": true,
+     "relation": "Excel 只寫「拍攝地」，尚未確認是 MV 還是節目",
+     "row": 13
+    }
+   ],
+   "rows": [
+    13
+   ],
+   "flags": [
+    "類型待確認"
+   ],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "mv"
+   ],
+   "groups": [
+    "rescene"
+   ]
+  },
+  {
+   "id": "s70feefa4",
+   "nameZh": "ssiyadeu",
+   "nameKo": "",
+   "region": "",
+   "area": "",
+   "cost": "",
+   "addressKo": "",
+   "kakaoUrl": "",
+   "loc": null,
+   "kakaoValid": null,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "rescene",
+     "type": "",
+     "note": "",
+     "source": "",
+     "cost": "",
+     "categories": [],
+     "typePending": true,
+     "relation": "Excel「類型」欄空白",
+     "row": 14
+    }
+   ],
+   "rows": [
+    14
+   ],
+   "flags": [
+    "類型待確認"
+   ],
+   "dupes": [],
+   "merged": false,
+   "categories": [],
+   "groups": [
+    "rescene"
+   ]
+  },
+  {
+   "id": "s0471da89",
+   "nameZh": "平壤一味",
+   "nameKo": "가람국시 청담점",
+   "region": "首爾市江南區",
+   "area": "首爾",
+   "cost": "價位偏高(₩13000)",
+   "addressKo": "서울 강남구 선릉로152길 15",
+   "kakaoUrl": "https://place.map.kakao.com/8121093",
+   "loc": {
+    "city": "서울",
+    "district": "강남구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "seventeen",
+     "type": "wvs會員出現過",
+     "note": "權順榮",
+     "source": "",
+     "cost": "價位偏高(₩13000)",
+     "categories": [
+      "same"
+     ],
+     "typePending": true,
+     "relation": "「wvs」推測為 Weverse，待確認",
+     "row": 17
+    }
+   ],
+   "rows": [
+    17
+   ],
+   "flags": [
+    "類型待確認"
+   ],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "seventeen"
+   ]
+  },
+  {
+   "id": "s6891e3a6",
+   "nameZh": "&meal",
+   "nameKo": "앤드밀 &meal",
+   "region": "首爾市江南區",
+   "area": "首爾",
+   "cost": "依餐點計價",
+   "addressKo": "서울 강남구 선릉로148길 52-5 지상1층",
+   "kakaoUrl": "https://place.map.kakao.com/924823985",
+   "loc": {
+    "city": "서울",
+    "district": "강남구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "seventeen",
+     "type": "ig有放過照片",
+     "note": "金珉奎",
+     "source": "",
+     "cost": "依餐點計價",
+     "categories": [
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 18
+    }
+   ],
+   "rows": [
+    18
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "seventeen"
+   ]
+  },
+  {
+   "id": "sd4e5f55a",
+   "nameZh": "哈斯拉藝術世界",
+   "nameKo": "하슬라아트월드",
+   "region": "江原市江陵",
+   "area": "江原道",
+   "cost": "門票 : ₩15000",
+   "addressKo": "강원 강릉시 강동면 율곡로 1441",
+   "kakaoUrl": "https://place.map.kakao.com/8143646",
+   "loc": {
+    "city": "강릉시",
+    "district": "",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "seventeen",
+     "type": "ig有放過照片",
+     "note": "李碩珉家族旅行",
+     "source": "",
+     "cost": "門票 : ₩15000",
+     "categories": [
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 19
+    }
+   ],
+   "rows": [
+    19
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "seventeen"
+   ]
+  },
+  {
+   "id": "s0a303953",
+   "nameZh": "鷹峰近鄰公園",
+   "nameKo": "응봉근린공원",
+   "region": "首爾城東區",
+   "area": "首爾",
+   "cost": "",
+   "addressKo": "서울 성동구 매봉18길 79",
+   "kakaoUrl": "https://place.map.kakao.com/1295232323",
+   "loc": {
+    "city": "서울",
+    "district": "성동구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "seventeen",
+     "type": "ig有放過照片",
+     "note": "李碩珉",
+     "source": "",
+     "cost": "",
+     "categories": [
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 20
+    }
+   ],
+   "rows": [
+    20
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "seventeen"
+   ]
+  },
+  {
+   "id": "s1cecfb86",
+   "nameZh": "New York Lots O Bagels",
+   "nameKo": "뉴욕라츠오베이글스",
+   "region": "首爾江南區狎鷗亭",
+   "area": "首爾",
+   "cost": "",
+   "addressKo": "서울 강남구 압구정로48길 28 건물전체",
+   "kakaoUrl": "https://place.map.kakao.com/1604111384",
+   "loc": {
+    "city": "서울",
+    "district": "강남구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "seventeen",
+     "type": "ig有放過照片",
+     "note": "李碩珉",
+     "source": "",
+     "cost": "",
+     "categories": [
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 21
+    }
+   ],
+   "rows": [
+    21
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "seventeen"
+   ]
+  },
+  {
+   "id": "s1080a049",
+   "nameZh": "yu deleine",
+   "nameKo": "유들렌",
+   "region": "首爾麻浦區",
+   "area": "首爾",
+   "cost": "",
+   "addressKo": "서울 마포구 와우산로25길 28 1층",
+   "kakaoUrl": "https://place.map.kakao.com/1024840834",
+   "loc": {
+    "city": "서울",
+    "district": "마포구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "seventeen",
+     "type": "ig有放過照片",
+     "note": "李碩珉",
+     "source": "",
+     "cost": "",
+     "categories": [
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 22
+    }
+   ],
+   "rows": [
+    22
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "seventeen"
+   ]
+  },
+  {
+   "id": "s29413b20",
+   "nameZh": "浦洞布丁",
+   "nameKo": "포동푸딩",
+   "region": "首爾城東區首爾森林",
+   "area": "首爾",
+   "cost": "",
+   "addressKo": "서울 성동구 서울숲2길 21 1층",
+   "kakaoUrl": "https://place.map.kakao.com/189613687",
+   "loc": {
+    "city": "서울",
+    "district": "성동구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "seventeen",
+     "type": "ig有放過照片",
+     "note": "夫勝寛",
+     "source": "",
+     "cost": "",
+     "categories": [
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 23
+    }
+   ],
+   "rows": [
+    23
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "seventeen"
+   ]
+  },
+  {
+   "id": "sde5907d4",
+   "nameZh": "濟州貓咪文創咖啡廳",
+   "nameKo": "제주냥이 jejumeow",
+   "region": "濟州島",
+   "area": "濟州",
+   "cost": "",
+   "addressKo": "제주 제주시 구좌읍 해맞이해안로 1178-1 노랑지붕",
+   "kakaoUrl": "https://place.map.kakao.com/1960031145",
+   "loc": {
+    "city": "제주시",
+    "district": "",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "seventeen",
+     "type": "ig有放過照片",
+     "note": "夫勝寛",
+     "source": "",
+     "cost": "",
+     "categories": [
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 24
+    }
+   ],
+   "rows": [
+    24
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "seventeen"
+   ]
+  },
+  {
+   "id": "s7401ea1f",
+   "nameZh": "景福宮",
+   "nameKo": "경복궁",
+   "region": "首爾鐘路區",
+   "area": "首爾",
+   "cost": "",
+   "addressKo": "서울 종로구 사직로 161 경복궁",
+   "kakaoUrl": "https://place.map.kakao.com/18619553",
+   "loc": {
+    "city": "서울",
+    "district": "종로구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "seventeen",
+     "type": "成員推薦體驗韓服",
+     "note": "全圓佑",
+     "source": "",
+     "cost": "",
+     "categories": [
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 25
+    }
+   ],
+   "rows": [
+    25
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "seventeen"
+   ]
+  },
+  {
+   "id": "s58682dee",
+   "nameZh": "首爾南山",
+   "nameKo": "N서울타워",
+   "region": "首爾龍山區",
+   "area": "首爾",
+   "cost": "纜車票價 : ₩15000/成人(往返)；₩12000/成人(單程)",
+   "addressKo": "서울 용산구 남산공원길 105",
+   "kakaoUrl": "https://place.map.kakao.com/1629378951",
+   "loc": {
+    "city": "서울",
+    "district": "용산구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "seventeen",
+     "type": "成員推薦",
+     "note": "S.coups",
+     "source": "",
+     "cost": "纜車票價 : ₩15000/成人(往返)；₩12000/成人(單程)",
+     "categories": [
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 26
+    }
+   ],
+   "rows": [
+    26
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "seventeen"
+   ]
+  },
+  {
+   "id": "scfeda379",
+   "nameZh": "KWANGYA@SEOUL（SM 娛樂總部 B1）",
+   "nameKo": "에스엠엔터테인먼트",
+   "region": "首爾市城東區",
+   "area": "首爾",
+   "cost": "免費入場（周邊與拍貼機另計）",
+   "addressKo": "서울 성동구 왕십리로 83-21",
+   "kakaoUrl": "https://place.map.kakao.com/26317051",
+   "loc": {
+    "city": "서울",
+    "district": "성동구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "aespa",
+     "type": "周邊 / 官方地標",
+     "note": "",
+     "source": "",
+     "cost": "免費入場（周邊與拍貼機另計）",
+     "categories": [
+      "official"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 28
+    }
+   ],
+   "rows": [
+    28
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "official"
+   ],
+   "groups": [
+    "aespa"
+   ]
+  },
+  {
+   "id": "scc94252a",
+   "nameZh": "星光大道（Star Avenue）",
+   "nameKo": "스타에비뉴 명동본점",
+   "region": "首爾市中區",
+   "area": "首爾",
+   "cost": "免費參觀",
+   "addressKo": "서울 중구 을지로 30 롯데백화점 명동본점 1층",
+   "kakaoUrl": "https://place.map.kakao.com/33943459",
+   "loc": {
+    "city": "서울",
+    "district": "중구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "aespa",
+     "type": "打卡地標",
+     "note": "手印牆",
+     "source": "",
+     "cost": "免費參觀",
+     "categories": [
+      "official"
+     ],
+     "typePending": true,
+     "relation": "公開的偶像主題地標",
+     "row": 29
+    }
+   ],
+   "rows": [
+    29
+   ],
+   "flags": [
+    "類型待確認"
+   ],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "official"
+   ],
+   "groups": [
+    "aespa"
+   ]
+  },
+  {
+   "id": "se67dbacb",
+   "nameZh": "實費屋",
+   "nameKo": "실비옥",
+   "region": "首爾城東區聖水洞",
+   "area": "首爾",
+   "cost": "₩10,900～₩14,900",
+   "addressKo": "서울 성동구 아차산로 126 더리브 세종타워 지하1층 B101호",
+   "kakaoUrl": "https://place.map.kakao.com/1907528700",
+   "loc": {
+    "city": "서울",
+    "district": "성동구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "aespa",
+     "type": "餐廳",
+     "note": "Karina 與 Giselle 推薦的餐廳，招牌為海帶牛肉湯",
+     "source": "",
+     "cost": "₩10,900～₩14,900",
+     "categories": [
+      "same"
+     ],
+     "typePending": true,
+     "relation": "Excel 只寫「餐廳」，與偶像的關聯待確認",
+     "row": 30
+    }
+   ],
+   "rows": [
+    30
+   ],
+   "flags": [
+    "類型待確認"
+   ],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "aespa"
+   ]
+  },
+  {
+   "id": "s082c6e1e",
+   "nameZh": "OEAT",
+   "nameKo": "오잇",
+   "region": "首爾特別市龍山區",
+   "area": "首爾",
+   "cost": "₩10,000～₩20,000",
+   "addressKo": "서울 용산구 신흥로 95",
+   "kakaoUrl": "https://place.map.kakao.com/1698143190",
+   "loc": {
+    "city": "서울",
+    "district": "용산구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "aespa",
+     "type": "ig有放過照片/成員打卡過",
+     "note": "Karina 與 Giselle 曾造訪打卡(咖啡廳)",
+     "source": "",
+     "cost": "₩10,000～₩20,000",
+     "categories": [
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 31
+    }
+   ],
+   "rows": [
+    31
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "aespa"
+   ]
+  },
+  {
+   "id": "sd353d3fc",
+   "nameZh": "Conte de Tulear",
+   "nameKo": "꽁티드툴레아 도산점",
+   "region": "首爾特別市江南區",
+   "area": "首爾",
+   "cost": "早午餐₩8,000～₩24,500/晚餐₩21,000～₩35,000",
+   "addressKo": "서울 강남구 압구정로4길 13-14",
+   "kakaoUrl": "https://place.map.kakao.com/179244712",
+   "loc": {
+    "city": "서울",
+    "district": "강남구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "aespa",
+     "type": "ig有放過照片/成員打卡過",
+     "note": "Ningning 同款人氣庭園早午餐與咖啡廳",
+     "source": "",
+     "cost": "早午餐₩8,000～₩24,500/晚餐₩21,000～₩35,000",
+     "categories": [
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 32
+    }
+   ],
+   "rows": [
+    32
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "aespa"
+   ]
+  },
+  {
+   "id": "sa96844ab",
+   "nameZh": "ASOTO",
+   "nameKo": "아소토베이커리",
+   "region": "首爾市中區",
+   "area": "首爾",
+   "cost": "單顆麵包價格大約落在₩3,500～₩4,500",
+   "addressKo": "서울 중구 수표로10길 19 1층",
+   "kakaoUrl": "https://place.map.kakao.com/1631356269",
+   "loc": {
+    "city": "서울",
+    "district": "중구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "aespa",
+     "type": "Winter Bubble",
+     "note": "",
+     "source": "",
+     "cost": "單顆麵包價格大約落在₩3,500～₩4,500",
+     "categories": [
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 33
+    }
+   ],
+   "rows": [
+    33
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "aespa"
+   ]
+  },
+  {
+   "id": "sba5f6361",
+   "nameZh": "AniFore 自然休養林（羊駝牧場)",
+   "nameKo": "애니포레 자연휴양림",
+   "region": "江原道平昌郡大關嶺面",
+   "area": "江原道",
+   "cost": "成人套票（含單軌列車）₩18,000；單純入園 ₩7,000",
+   "addressKo": "강원특별자치도 평창군 대관령면 올림픽로 715",
+   "kakaoUrl": "https://place.map.kakao.com/1957576670",
+   "loc": {
+    "city": "평창군",
+    "district": "",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "aespa",
+     "type": "團綜拍攝地（《Synk Road》）",
+     "note": "",
+     "source": "",
+     "cost": "成人套票（含單軌列車）₩18,000；單純入園 ₩7,000",
+     "categories": [
+      "variety"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 34
+    }
+   ],
+   "rows": [
+    34
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "variety"
+   ],
+   "groups": [
+    "aespa"
+   ]
+  },
+  {
+   "id": "s3506205a",
+   "nameZh": "平昌六百畝地",
+   "nameKo": "육백마지기",
+   "region": "江原道平昌郡美灘面",
+   "area": "江原道",
+   "cost": "免費參觀",
+   "addressKo": "강원특별자치도 평창군 미탄면 회동리 1-75",
+   "kakaoUrl": "https://place.map.kakao.com/25339410",
+   "loc": {
+    "city": "평창군",
+    "district": "",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "aespa",
+     "type": "團綜拍攝地（《Synk Road》）",
+     "note": "",
+     "source": "",
+     "cost": "免費參觀",
+     "categories": [
+      "variety"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 35
+    }
+   ],
+   "rows": [
+    35
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "variety"
+   ],
+   "groups": [
+    "aespa"
+   ]
+  },
+  {
+   "id": "s0e4a68a3",
+   "nameZh": "天上家屋",
+   "nameKo": "천상가옥",
+   "region": "首爾市城東區聖水洞",
+   "area": "首爾",
+   "cost": "飲品/甜點約 ₩6,500～₩8,500",
+   "addressKo": "서울 성동구 성수이로14길 14 A동 3층 (우)04784",
+   "kakaoUrl": "https://place.map.kakao.com/1501931765",
+   "loc": {
+    "city": "서울",
+    "district": "성동구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "aespa",
+     "type": "節目拍攝/成員推薦",
+     "note": "Karina 在節目《Travel Diary: Seoul(트래블 다이어리: 소울; 서울)》中造訪並大推招牌胡椒蜂蜜拿鐵",
+     "source": "",
+     "cost": "飲品/甜點約 ₩6,500～₩8,500",
+     "categories": [
+      "variety",
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 36
+    }
+   ],
+   "rows": [
+    36
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "variety",
+    "same"
+   ],
+   "groups": [
+    "aespa"
+   ]
+  },
+  {
+   "id": "sc8a7fed7",
+   "nameZh": "亭川地下人行道",
+   "nameKo": "정천지하차도",
+   "region": "京畿道水原市",
+   "area": "京畿道",
+   "cost": "免費",
+   "addressKo": "경기 수원시 팔달구 화서동 464-8",
+   "kakaoUrl": "https://place.map.kakao.com/15147365",
+   "loc": {
+    "city": "수원시",
+    "district": "",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "aespa",
+     "type": "MV拍攝地",
+     "note": "《Thirsty》Track Video 拍攝地",
+     "source": "",
+     "cost": "免費",
+     "categories": [
+      "mv"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 37
+    }
+   ],
+   "rows": [
+    37
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "mv"
+   ],
+   "groups": [
+    "aespa"
+   ]
+  },
+  {
+   "id": "sc049df68",
+   "nameZh": "愛寶樂園",
+   "nameKo": "에버랜드",
+   "region": "京畿道龍仁市",
+   "area": "京畿道",
+   "cost": "₩55,000～₩71,000",
+   "addressKo": "경기 용인시 처인구 포곡읍 에버랜드로 199",
+   "kakaoUrl": "https://place.map.kakao.com/784414359",
+   "loc": {
+    "city": "용인시",
+    "district": "",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "aespa",
+     "type": "MV拍攝地",
+     "note": "《KISS N TELL》MV",
+     "source": "",
+     "cost": "₩55,000～₩71,000",
+     "categories": [
+      "mv"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 38
+    }
+   ],
+   "rows": [
+    38
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "mv"
+   ],
+   "groups": [
+    "aespa"
+   ]
+  },
+  {
+   "id": "s84062856",
+   "nameZh": "火桶食堂",
+   "nameKo": "화통식당",
+   "region": "首爾江南區論峴洞",
+   "area": "首爾",
+   "cost": "₩10,000～₩60,000",
+   "addressKo": "서울 강남구 선릉로131길 8 1층",
+   "kakaoUrl": "https://place.map.kakao.com/537925408",
+   "loc": {
+    "city": "서울",
+    "district": "강남구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "aespa",
+     "type": "ig限時動態",
+     "note": "Karina、Winter、Ningning 曾一起造訪的韓式烤肉店，店內貼有成員合照認證",
+     "source": "",
+     "cost": "₩10,000～₩60,000",
+     "categories": [
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 39
+    }
+   ],
+   "rows": [
+    39
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "aespa"
+   ]
+  },
+  {
+   "id": "s4131260f",
+   "nameZh": "東海望祥汽車露營渡假村",
+   "nameKo": "망상오토캠핑리조트",
+   "region": "江原道東海市望祥洞",
+   "area": "江原道",
+   "cost": "淡季:₩15,000 ～₩ 370,000/旺季: ₩32,000 ～₩ 480,000",
+   "addressKo": "강원특별자치도 동해시 동해대로 6370",
+   "kakaoUrl": "https://place.map.kakao.com/816303389",
+   "loc": {
+    "city": "동해시",
+    "district": "",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "aespa",
+     "type": "團綜拍攝地（《Synk Road》",
+     "note": "",
+     "source": "",
+     "cost": "淡季:₩15,000 ～₩ 370,000/旺季: ₩32,000 ～₩ 480,000",
+     "categories": [
+      "variety"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 40
+    }
+   ],
+   "rows": [
+    40
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "variety"
+   ],
+   "groups": [
+    "aespa"
+   ]
+  },
+  {
+   "id": "s454638f5",
+   "nameZh": "禮山常設市場",
+   "nameKo": "예산상설시장",
+   "region": "忠清南道禮山郡",
+   "area": "忠清南道",
+   "cost": "免費入場；餐飲另計",
+   "addressKo": "충청남도 예산군 예산읍 형제고개로 967",
+   "kakaoUrl": "https://place.map.kakao.com/324120823",
+   "loc": {
+    "city": "예산군",
+    "district": "",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "tws",
+     "type": "節目行程推薦",
+     "note": "申惟、志薫",
+     "source": "",
+     "cost": "免費入場；餐飲另計",
+     "categories": [
+      "variety"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 42
+    }
+   ],
+   "rows": [
+    42
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "variety"
+   ],
+   "groups": [
+    "tws"
+   ]
+  },
+  {
+   "id": "s1302fa5d",
+   "nameZh": "修德寺",
+   "nameKo": "수덕사",
+   "region": "忠清南道禮山郡",
+   "area": "忠清南道",
+   "cost": "入場免費；停車費另計",
+   "addressKo": "충청남도 예산군 덕산면 수덕사안길 79",
+   "kakaoUrl": "https://place.map.kakao.com/17737530",
+   "loc": {
+    "city": "예산군",
+    "district": "",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "tws",
+     "type": "節目行程推薦",
+     "note": "申惟、志薫",
+     "source": "",
+     "cost": "入場免費；停車費另計",
+     "categories": [
+      "variety"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 43
+    }
+   ],
+   "rows": [
+    43
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "variety"
+   ],
+   "groups": [
+    "tws"
+   ]
+  },
+  {
+   "id": "s5bac8ee0",
+   "nameZh": "德山溫泉",
+   "nameKo": "덕산온천",
+   "region": "忠清南道禮山郡",
+   "area": "忠清南道",
+   "cost": "依各設施方案",
+   "addressKo": "충청남도 예산군 덕산면 온천단지 일대",
+   "kakaoUrl": "https://place.map.kakao.com/18489306",
+   "loc": {
+    "city": "예산군",
+    "district": "",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "tws",
+     "type": "節目行程推薦",
+     "note": "申惟、志薫",
+     "source": "",
+     "cost": "依各設施方案",
+     "categories": [
+      "variety"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 44
+    }
+   ],
+   "rows": [
+    44
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "variety"
+   ],
+   "groups": [
+    "tws"
+   ]
+  },
+  {
+   "id": "sa4463538",
+   "nameZh": "禮堂湖吊橋",
+   "nameKo": "예당호 출렁다리",
+   "region": "忠清南道禮山郡",
+   "area": "忠清南道",
+   "cost": "免費",
+   "addressKo": "충청남도 예산군 응봉면 예당관광로 161",
+   "kakaoUrl": "https://kko.to/5TNwi4StRP",
+   "loc": {
+    "city": "예산군",
+    "district": "",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "tws",
+     "type": "節目行程推薦",
+     "note": "",
+     "source": "",
+     "cost": "免費",
+     "categories": [
+      "variety"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 45
+    }
+   ],
+   "rows": [
+    45
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "variety"
+   ],
+   "groups": [
+    "tws"
+   ]
+  },
+  {
+   "id": "se677edcf",
+   "nameZh": "JYP 娛樂大樓",
+   "nameKo": "JYP 엔터테인먼트",
+   "region": "首爾市江東區",
+   "area": "首爾",
+   "cost": "免費",
+   "addressKo": "서울 강동구 강동대로 205",
+   "kakaoUrl": "https://place.map.kakao.com/1613395579",
+   "loc": {
+    "city": "서울",
+    "district": "강동구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "nmixx",
+     "type": "公司",
+     "note": "不能隨意進入參觀，可在建築外拍照打卡",
+     "source": "",
+     "cost": "免費",
+     "categories": [
+      "official"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 47
+    }
+   ],
+   "rows": [
+    47
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "official"
+   ],
+   "groups": [
+    "nmixx"
+   ]
+  },
+  {
+   "id": "s190353b7",
+   "nameZh": "汝矣島漢江公園",
+   "nameKo": "여의도 한강공원",
+   "region": "首爾特別市",
+   "area": "首爾",
+   "cost": "免費/租單車~₩3,000",
+   "addressKo": "서울 영등포구 여의도동 85",
+   "kakaoUrl": "https://place.map.kakao.com/10952963",
+   "loc": {
+    "city": "서울",
+    "district": "영등포구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "nmixx",
+     "type": "vlog推薦",
+     "note": "",
+     "source": "",
+     "cost": "免費/租單車~₩3,000",
+     "categories": [
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 48
+    },
+    {
+     "group": "day6",
+     "type": "MV拍攝地",
+     "note": "\"You Were Beautiful\" (예뻤어)的MV拍攝場地",
+     "source": "",
+     "cost": "免費",
+     "categories": [
+      "mv"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 54
+    }
+   ],
+   "rows": [
+    48,
+    54
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": true,
+   "categories": [
+    "same",
+    "mv"
+   ],
+   "groups": [
+    "nmixx",
+    "day6"
+   ]
+  },
+  {
+   "id": "sb71d092b",
+   "nameZh": "두레박고을",
+   "nameKo": "두레박고을",
+   "region": "江原道三陟市",
+   "area": "江原道",
+   "cost": "一人~₩12,000–₩20,000",
+   "addressKo": "강원특별자치도 삼척시 대학로 93 1층",
+   "kakaoUrl": "https://place.map.kakao.com/27092283",
+   "loc": {
+    "city": "삼척시",
+    "district": "",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "day6",
+     "type": "曾在「兩天一夜」去過的餐廳",
+     "note": "YoungK和Sungjin曾在節目兩天一夜中一起去過",
+     "source": "",
+     "cost": "一人~₩12,000–₩20,000",
+     "categories": [
+      "variety"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 52
+    }
+   ],
+   "rows": [
+    52
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "variety"
+   ],
+   "groups": [
+    "day6"
+   ]
+  },
+  {
+   "id": "s9380c532",
+   "nameZh": "Café : Onion",
+   "nameKo": "어니언 명동",
+   "region": "首爾特別市",
+   "area": "首爾",
+   "cost": "一人~₩8,000–₩15,000",
+   "addressKo": "서울 중구 명동10길 35-18",
+   "kakaoUrl": "https://place.map.kakao.com/2102758985",
+   "loc": {
+    "city": "서울",
+    "district": "중구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "day6",
+     "type": "成員推薦",
+     "note": "Sungjin推薦洋蔥可頌與海鹽奶油拿鐵",
+     "source": "",
+     "cost": "一人~₩8,000–₩15,000",
+     "categories": [
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 53
+    }
+   ],
+   "rows": [
+    53
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "day6"
+   ]
+  },
+  {
+   "id": "s043285bf",
+   "nameZh": "永珍豬肉湯飯 總店",
+   "nameKo": "영진돼지국밥 본점",
+   "region": "釜山市沙下區",
+   "area": "釜山",
+   "cost": "一人~₩10,000–₩13,000",
+   "addressKo": "부산 사하구 하신번영로157번길 39 1층",
+   "kakaoUrl": "https://place.map.kakao.com/16867846",
+   "loc": {
+    "city": "부산",
+    "district": "사하구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "day6",
+     "type": "成員推薦",
+     "note": "Sungjin推薦湯飯，尤其수육백반set",
+     "source": "",
+     "cost": "一人~₩10,000–₩13,000",
+     "categories": [
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 55
+    }
+   ],
+   "rows": [
+    55
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "day6"
+   ]
+  },
+  {
+   "id": "s15ad1e74",
+   "nameZh": "HYBE 總部大樓",
+   "nameKo": "하이브",
+   "region": "首爾龍山區",
+   "area": "首爾",
+   "cost": "免費（僅限外部拍照）",
+   "addressKo": "서울 용산구 한강대로 42",
+   "kakaoUrl": "",
+   "loc": {
+    "city": "서울",
+    "district": "용산구",
+    "approx": false
+   },
+   "kakaoValid": null,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "bts",
+     "type": "公司",
+     "note": "",
+     "source": "",
+     "cost": "免費（僅限外部拍照）",
+     "categories": [
+      "official"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 57
+    }
+   ],
+   "rows": [
+    57
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "official"
+   ],
+   "groups": [
+    "bts"
+   ]
+  },
+  {
+   "id": "s45d42348",
+   "nameZh": "Black Drum 咖啡廳",
+   "nameKo": "블랙드럼 용산점",
+   "region": "首爾龍山區",
+   "area": "首爾",
+   "cost": "低消一杯飲品（約 4,500–6,500 韓元）",
+   "addressKo": "서울 용산구 한강대로10길 11-21",
+   "kakaoUrl": "",
+   "loc": {
+    "city": "서울",
+    "district": "용산구",
+    "approx": false
+   },
+   "kakaoValid": null,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "bts",
+     "type": "BTS 主題咖啡廳",
+     "note": "",
+     "source": "",
+     "cost": "低消一杯飲品（約 4,500–6,500 韓元）",
+     "categories": [
+      "same"
+     ],
+     "typePending": true,
+     "relation": "粉絲主題店，並非成員親自造訪",
+     "row": 58
+    }
+   ],
+   "rows": [
+    58
+   ],
+   "flags": [
+    "類型待確認"
+   ],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "bts"
+   ]
+  },
+  {
+   "id": "s1f1de61f",
+   "nameZh": "Superstar 辣炒年糕",
+   "nameKo": "슈퍼스타 떡볶이",
+   "region": "首爾龍山區",
+   "area": "首爾",
+   "cost": "依餐點計費（約 4,000–10,000 韓元）",
+   "addressKo": "서울 용산구 한강대로15길 19-19",
+   "kakaoUrl": "",
+   "loc": {
+    "city": "서울",
+    "district": "용산구",
+    "approx": false
+   },
+   "kakaoValid": null,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "bts",
+     "type": "平價小吃店",
+     "note": "",
+     "source": "",
+     "cost": "依餐點計費（約 4,000–10,000 韓元）",
+     "categories": [
+      "same"
+     ],
+     "typePending": true,
+     "relation": "Excel 未寫明與偶像的關聯",
+     "row": 59
+    }
+   ],
+   "rows": [
+    59
+   ],
+   "flags": [
+    "類型待確認"
+   ],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "bts"
+   ]
+  },
+  {
+   "id": "s484d2559",
+   "nameZh": "韓國國立中央博物館",
+   "nameKo": "국립중앙박물관",
+   "region": "首爾龍山區",
+   "area": "首爾",
+   "cost": "常設展免費（特展需購票）",
+   "addressKo": "서울 용산구 서빙고로 137",
+   "kakaoUrl": "",
+   "loc": {
+    "city": "서울",
+    "district": "용산구",
+    "approx": false
+   },
+   "kakaoValid": null,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "bts",
+     "type": "聯合國演講與畢業典禮舞台拍攝地",
+     "note": "",
+     "source": "",
+     "cost": "常設展免費（特展需購票）",
+     "categories": [
+      "mv"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 60
+    }
+   ],
+   "rows": [
+    60
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "mv"
+   ],
+   "groups": [
+    "bts"
+   ]
+  },
+  {
+   "id": "s3b758f0e",
+   "nameZh": "汝矣島漢江公園「碩珍森林」",
+   "nameKo": "여의도한강공원",
+   "region": "首爾永登浦區（漢江周邊）",
+   "area": "首爾",
+   "cost": "免費",
+   "addressKo": "서울 영등포구 여의동로 330",
+   "kakaoUrl": "",
+   "loc": {
+    "city": "서울",
+    "district": "영등포구",
+    "approx": false
+   },
+   "kakaoValid": null,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "bts",
+     "type": "粉絲為 Jin 捐建的紀念樹林",
+     "note": "",
+     "source": "",
+     "cost": "免費",
+     "categories": [
+      "same"
+     ],
+     "typePending": true,
+     "relation": "粉絲紀念地點，並非成員親自造訪",
+     "row": 61
+    }
+   ],
+   "rows": [
+    61
+   ],
+   "flags": [
+    "類型待確認"
+   ],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "bts"
+   ],
+   "infos": [
+    "位於汝矣島漢江公園內"
+   ]
+  },
+  {
+   "id": "s987351cd",
+   "nameZh": "押忍！！日式蒸籠料理 汝矣島店",
+   "nameKo": "오쓰세이로무시 여의도점",
+   "region": "首爾永登浦區（漢江周邊）",
+   "area": "首爾",
+   "cost": "依餐點計費（午間約 15,000–25,000 韓元起）",
+   "addressKo": "서울 영등포구 국제금융로8길 25",
+   "kakaoUrl": "",
+   "loc": {
+    "city": "서울",
+    "district": "영등포구",
+    "approx": false
+   },
+   "kakaoValid": null,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "bts",
+     "type": "Jin 與哥哥共同經營的日式蒸籠料理餐廳",
+     "note": "",
+     "source": "",
+     "cost": "依餐點計費（午間約 15,000–25,000 韓元起）",
+     "categories": [
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 62
+    }
+   ],
+   "rows": [
+    62
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "bts"
+   ]
+  },
+  {
+   "id": "s462757c9",
+   "nameZh": "首爾林「BTS 紀念長椅」",
+   "nameKo": "서울숲",
+   "region": "首爾城東區（漢江周邊）",
+   "area": "首爾",
+   "cost": "免費",
+   "addressKo": "서울 성동구 뚝섬로 273",
+   "kakaoUrl": "",
+   "loc": {
+    "city": "서울",
+    "district": "성동구",
+    "approx": false
+   },
+   "kakaoValid": null,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "bts",
+     "type": "粉絲捐贈的成員紀念長椅",
+     "note": "",
+     "source": "",
+     "cost": "免費",
+     "categories": [
+      "same"
+     ],
+     "typePending": true,
+     "relation": "粉絲紀念地點，並非成員親自造訪",
+     "row": 63
+    }
+   ],
+   "rows": [
+    63
+   ],
+   "flags": [
+    "類型待確認"
+   ],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "bts"
+   ]
+  },
+  {
+   "id": "s85e67cf3",
+   "nameZh": "有情食堂",
+   "nameKo": "유정식당",
+   "region": "首爾江南區（論峴洞）",
+   "area": "首爾",
+   "cost": "一人~₩9,000–₩15,000",
+   "addressKo": "서울 강남구 도산대로28길 14",
+   "kakaoUrl": "",
+   "loc": {
+    "city": "서울",
+    "district": "강남구",
+    "approx": false
+   },
+   "kakaoValid": null,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "bts",
+     "type": "練習生時期常去的家常餐館",
+     "note": "",
+     "source": "",
+     "cost": "一人~₩9,000–₩15,000",
+     "categories": [
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 64
+    }
+   ],
+   "rows": [
+    64
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "bts"
+   ]
+  },
+  {
+   "id": "s63aa41a8",
+   "nameZh": "Big Hit 舊址",
+   "nameKo": "청구빌딩",
+   "region": "首爾江南區（論峴洞）",
+   "area": "首爾",
+   "cost": "免費",
+   "addressKo": "서울 강남구 도산대로16길 13-20",
+   "kakaoUrl": "",
+   "loc": {
+    "city": "서울",
+    "district": "강남구",
+    "approx": false
+   },
+   "kakaoValid": null,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "bts",
+     "type": "舊公司所在，轉角為智旻儲值超商",
+     "note": "",
+     "source": "",
+     "cost": "免費",
+     "categories": [
+      "official"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 65
+    }
+   ],
+   "rows": [
+    65
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "official"
+   ],
+   "groups": [
+    "bts"
+   ]
+  },
+  {
+   "id": "s9acf5e64",
+   "nameZh": "GS25 江南永東店",
+   "nameKo": "GS25 강남영동점",
+   "region": "首爾江南區（論峴洞）",
+   "area": "首爾",
+   "cost": "一人~₩2,000–₩10,000",
+   "addressKo": "서울 강남구 논현로149길 50",
+   "kakaoUrl": "",
+   "loc": {
+    "city": "서울",
+    "district": "강남구",
+    "approx": false
+   },
+   "kakaoValid": null,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "bts",
+     "type": "宿舍時期常買宵夜的便利商店",
+     "note": "",
+     "source": "",
+     "cost": "一人~₩2,000–₩10,000",
+     "categories": [
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 66
+    }
+   ],
+   "rows": [
+    66
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "bts"
+   ]
+  },
+  {
+   "id": "s48175189",
+   "nameZh": "鶴洞公園",
+   "nameKo": "학동공원",
+   "region": "首爾江南區（論峴洞）",
+   "area": "首爾",
+   "cost": "免費",
+   "addressKo": "서울 강남구 논현동 40-26",
+   "kakaoUrl": "",
+   "loc": {
+    "city": "서울",
+    "district": "강남구",
+    "approx": false
+   },
+   "kakaoValid": null,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "bts",
+     "type": "練習生時期談心公園，《新人王》拍攝地",
+     "note": "",
+     "source": "",
+     "cost": "免費",
+     "categories": [
+      "same",
+      "variety"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 67
+    }
+   ],
+   "rows": [
+    67
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same",
+    "variety"
+   ],
+   "groups": [
+    "bts"
+   ]
+  },
+  {
+   "id": "se7f76102",
+   "nameZh": "休家咖啡廳",
+   "nameKo": "카페 휴가",
+   "region": "首爾江南區（論峴洞）",
+   "area": "首爾",
+   "cost": "一人~₩6,000–₩15,000",
+   "addressKo": "서울 강남구 논현로119길 16",
+   "kakaoUrl": "",
+   "loc": {
+    "city": "서울",
+    "district": "강남구",
+    "approx": false
+   },
+   "kakaoValid": null,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "bts",
+     "type": "防彈第四個舊宿舍改建的咖啡廳",
+     "note": "",
+     "source": "",
+     "cost": "一人~₩6,000–₩15,000",
+     "categories": [
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 68
+    }
+   ],
+   "rows": [
+    68
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "bts"
+   ]
+  },
+  {
+   "id": "sa0ab446b",
+   "nameZh": "Laundry Pizza",
+   "nameKo": "런드리피자",
+   "region": "首爾江南區（驛三洞）",
+   "area": "首爾",
+   "cost": "一人~₩10,000–₩20,000",
+   "addressKo": "서울 강남구 봉은사로4길 22",
+   "kakaoUrl": "",
+   "loc": {
+    "city": "서울",
+    "district": "강남구",
+    "approx": false
+   },
+   "kakaoValid": null,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "bts",
+     "type": "《LY 承 'Her'》專輯概念照拍攝地",
+     "note": "",
+     "source": "",
+     "cost": "一人~₩10,000–₩20,000",
+     "categories": [
+      "mv"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 69
+    }
+   ],
+   "rows": [
+    69
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "mv"
+   ],
+   "groups": [
+    "bts"
+   ]
+  },
+  {
+   "id": "s0c4994bb",
+   "nameZh": "K-Star Road",
+   "nameKo": "K스타로드",
+   "region": "首爾江南區（狎鷗亭）",
+   "area": "首爾",
+   "cost": "免費",
+   "addressKo": "서울 강남구 압구정로 407",
+   "kakaoUrl": "",
+   "loc": {
+    "city": "서울",
+    "district": "강남구",
+    "approx": false
+   },
+   "kakaoValid": null,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "bts",
+     "type": "街頭設有 BTS 專屬彩繪小熊公仔",
+     "note": "",
+     "source": "",
+     "cost": "免費",
+     "categories": [
+      "official"
+     ],
+     "typePending": true,
+     "relation": "公開的偶像主題地標",
+     "row": 70
+    }
+   ],
+   "rows": [
+    70
+   ],
+   "flags": [
+    "類型待確認"
+   ],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "official"
+   ],
+   "groups": [
+    "bts"
+   ]
+  },
+  {
+   "id": "s21cd81c3",
+   "nameZh": "景星麵包",
+   "nameKo": "경성빵공장 올림픽공원점",
+   "region": "首爾市江東區",
+   "area": "首爾",
+   "cost": "一人~₩8,000–₩18,000",
+   "addressKo": "서울 강동구 강동대로53길 18 진스빌딩 1층 101호",
+   "kakaoUrl": "https://place.map.kakao.com/1129079386",
+   "loc": {
+    "city": "서울",
+    "district": "강동구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "itzy",
+     "type": "成員時常造訪",
+     "note": "ITZY成員時常造訪，店內設有簽名牆",
+     "source": "",
+     "cost": "一人~₩8,000–₩18,000",
+     "categories": [
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 72
+    }
+   ],
+   "rows": [
+    72
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "itzy"
+   ]
+  },
+  {
+   "id": "s1f7e416a",
+   "nameZh": "倫敦貝果博物館",
+   "nameKo": "런던베이글뮤지엄 안국",
+   "region": "首爾市鐘路區",
+   "area": "首爾",
+   "cost": "依購買品項決定",
+   "addressKo": "서울 종로구 북촌로4길 20 연화빌딩 1-2층",
+   "kakaoUrl": "https://place.map.kakao.com/314463146",
+   "loc": {
+    "city": "서울",
+    "district": "종로구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "ive",
+     "type": "成員推薦",
+     "note": "員瑛、兪真、Liz曾提及其為最喜歡造訪的店之一",
+     "source": "",
+     "cost": "依購買品項決定",
+     "categories": [
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 74
+    }
+   ],
+   "rows": [
+    74
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "ive"
+   ]
+  },
+  {
+   "id": "s6eb6e5b0",
+   "nameZh": "Fawcett Yeonhee",
+   "nameKo": "포셋 연희",
+   "region": "首爾市西大門區",
+   "area": "首爾",
+   "cost": "依購買品項決定",
+   "addressKo": "서울 서대문구 증가로 18 연희빌딩 3층 305호",
+   "kakaoUrl": "https://place.map.kakao.com/218862683",
+   "loc": {
+    "city": "서울",
+    "district": "서대문구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "ive",
+     "type": "成員造訪",
+     "note": "Rei曾造訪購買給成員的卡片等",
+     "source": "",
+     "cost": "依購買品項決定",
+     "categories": [
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 75
+    }
+   ],
+   "rows": [
+    75
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "ive"
+   ]
+  },
+  {
+   "id": "s329928f7",
+   "nameZh": "mmn",
+   "nameKo": "mmn",
+   "region": "首爾市江南區",
+   "area": "首爾",
+   "cost": "依購買品項決定",
+   "addressKo": "서울 강남구 도산대로66길 39 1층 101호",
+   "kakaoUrl": "https://place.map.kakao.com/1461041591",
+   "loc": {
+    "city": "서울",
+    "district": "강남구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "ive",
+     "type": "ig有放過照片/成員打卡過",
+     "note": "員瑛、兪真曾在ig分享",
+     "source": "",
+     "cost": "依購買品項決定",
+     "categories": [
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 76
+    }
+   ],
+   "rows": [
+    76
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "ive"
+   ]
+  }
+ ]
+};
