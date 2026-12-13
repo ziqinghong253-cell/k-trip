@@ -83,17 +83,21 @@
     return map;
   }
 
+  /* Kakao 回傳的店家網址是 http 開頭，改成 https；沒有網址就用店家編號組出 Kakao Map 地點頁 */
+  const placeUrl = (p) => KT.safeUrl(String(p.place_url || "").replace(/^http:\/\//i, "https://"))
+    || (/^\d+$/.test(String(p.id || "")) ? "https://place.map.kakao.com/" + p.id : "https://map.kakao.com/?q=" + encodeURIComponent(p.place_name || ""));
+
   /* ---------- 附近設施 ---------- */
   function nearbyList(kakao, map, center, listEl) {
     const sv = kakao.maps.services, OK = sv.Status.OK, places = new sv.Places();
     const opt = { location: center, radius: 600, sort: sv.SortBy.DISTANCE };
     const draw = (title, ic, items, cls) => `<div class="nb-group"><h4>${ic} ${title}</h4>${items.length ? `<ul>${items.slice(0, 3).map((p) =>
-      `<li><a href="${esc(KT.safeUrl(p.place_url) || "#")}" target="_blank" rel="noopener noreferrer">${esc(p.place_name)}</a><span>${p.distance ? esc(p.distance) + " 公尺" : ""}</span></li>`).join("")}</ul>` : '<p class="muted small">600 公尺內沒有找到</p>'}</div>`;
+      `<li><a class="nb-link" href="${esc(placeUrl(p))}" target="_blank" rel="noopener noreferrer">${esc(p.place_name)}${KT.icon("external")}</a><span>${p.distance ? esc(p.distance) + " 公尺" : ""}</span></li>`).join("")}</ul>` : '<p class="muted small">600 公尺內沒有找到</p>'}</div>`;
     const res = {};
     const finish = () => {
       if (!res.cs || !res.wc) return;
       listEl.innerHTML = draw("便利商店", "🏪", res.cs) + draw("公共廁所", "🚻", res.wc) +
-        '<p class="muted small">資料來自 Kakao 地圖，營業時間請以現場為準。</p>';
+        '<p class="muted small">點店名可以在 Kakao Map 看位置與營業資訊（開新分頁）。資料來自 Kakao 地圖，營業時間請以現場為準。</p>';
       res.cs.slice(0, 3).forEach((p) => pin(kakao, map, new kakao.maps.LatLng(p.y, p.x), "便", "pin-cs", p.place_name));
       res.wc.slice(0, 3).forEach((p) => pin(kakao, map, new kakao.maps.LatLng(p.y, p.x), "廁", "pin-wc", p.place_name));
     };

@@ -36,10 +36,10 @@
     edit: '<path d="M4 20h4L19 9l-4-4L4 16z"/>',
     note: '<path d="M5 4h14v16H5zM8 9h8M8 13h8M8 17h5"/>',
   };
-  KT.icon = (name, cls) => `<svg viewBox="0 0 24 24" aria-hidden="true"${cls ? ` class="${cls}"` : ""}>${P[name] || ""}</svg>`;
+  KT.icon = (name, cls) => `<svg class="ic${cls ? " " + cls : ""}" viewBox="0 0 24 24" aria-hidden="true">${P[name] || ""}</svg>`;
   KT.catIcon = { variety: "tv", mv: "film", same: "camera", official: "building" };
 
-  KT.kakaoIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#191600" d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7l-1 3.6c-.1.3.3.6.6.4l4.2-2.8c.5.1 1 .1 1.5.1 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg>';
+  KT.kakaoIcon = '<svg class="ic ic-kakao" viewBox="0 0 24 24" aria-hidden="true"><path fill="#191600" d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7l-1 3.6c-.1.3.3.6.6.4l4.2-2.8c.5.1 1 .1 1.5.1 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg>';
 
   /* ---------- 標籤 ---------- */
   KT.catChip = (cid) => {
