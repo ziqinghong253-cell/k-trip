@@ -25,37 +25,39 @@
     return out;
   }
 
-  /* 首頁插圖：首爾天際線（N 首爾塔、韓屋屋簷、漢江） */
-  const HERO_ART = `<svg viewBox="0 0 520 400" role="img" aria-label="首爾天際線插圖：N首爾塔、韓屋與漢江">
+  /* 首頁插圖：首爾夜景（N 首爾塔、大樓燈光）與發光的應援棒 */
+  const HERO_ART = `<svg viewBox="0 0 520 420" role="img" aria-label="插圖：首爾夜景與發光的應援棒">
     <defs>
-      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".18"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".04"/></linearGradient>
-      <linearGradient id="river" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7CA2C9" stop-opacity=".55"/><stop offset="1" stop-color="#B2D0EA" stop-opacity=".8"/></linearGradient>
+      <radialGradient id="hGlow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F6D3E6"/><stop offset=".4" stop-color="#C77DB5" stop-opacity=".75"/><stop offset="1" stop-color="#7CA2C9" stop-opacity="0"/></radialGradient>
+      <linearGradient id="hBall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4B5D2"/><stop offset=".55" stop-color="#B07AB8"/><stop offset="1" stop-color="#7CA2C9"/></linearGradient>
+      <linearGradient id="hWin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16324D"/><stop offset="1" stop-color="#0A1A2A"/></linearGradient>
     </defs>
-    <rect x="10" y="10" width="500" height="380" rx="36" fill="url(#sky)" stroke="rgba(255,255,255,.25)"/>
-    <circle cx="400" cy="92" r="36" fill="#FFFFFF" opacity=".9"/>
-    <path d="M10 268 C 90 200, 150 210, 210 172 C 260 140, 300 150, 340 182 C 390 220, 450 200, 510 230 L510 330 L10 330 Z" fill="#7CA2C9" opacity=".55"/>
-    <path d="M10 292 C 100 250, 170 262, 250 236 C 330 210, 420 250, 510 248 L510 340 L10 340 Z" fill="#3F7FB3" opacity=".7"/>
-    <g fill="#FFFFFF">
-      <rect x="236" y="150" width="8" height="34" rx="2"/>
-      <path d="M226 150 h28 l-4 -10 h-20 z"/>
-      <rect x="238" y="96" width="4" height="46"/>
-      <rect x="232" y="128" width="16" height="10" rx="3"/>
-      <circle cx="240" cy="92" r="4"/>
+    <rect x="8" y="8" width="504" height="404" rx="30" fill="url(#hWin)" stroke="rgba(230,190,218,.25)"/>
+    <g fill="#E6BEDA" opacity=".8"><circle cx="70" cy="60" r="1.6"/><circle cx="150" cy="40" r="1.2"/><circle cx="210" cy="90" r="1.4"/><circle cx="320" cy="50" r="1.2"/><circle cx="110" cy="130" r="1"/><circle cx="260" cy="30" r="1"/></g>
+    <g fill="#12304B">
+      <rect x="30" y="250" width="46" height="150"/><rect x="82" y="214" width="34" height="186"/><rect x="122" y="268" width="56" height="132"/>
+      <rect x="300" y="236" width="40" height="164"/><rect x="346" y="200" width="30" height="200"/><rect x="382" y="250" width="60" height="150"/><rect x="448" y="226" width="40" height="174"/>
     </g>
-    <g fill="#FFFFFF" opacity=".92">
-      <rect x="70" y="262" width="26" height="40"/><rect x="100" y="248" width="20" height="54"/><rect x="124" y="270" width="30" height="32"/>
-      <rect x="340" y="250" width="22" height="52"/><rect x="366" y="236" width="28" height="66"/><rect x="398" y="258" width="18" height="44"/><rect x="420" y="268" width="30" height="34"/>
+    <g fill="#7CA2C9" opacity=".85">
+      <rect x="40" y="268" width="6" height="6"/><rect x="56" y="300" width="6" height="6"/><rect x="92" y="236" width="6" height="6"/><rect x="100" y="290" width="6" height="6"/><rect x="138" y="290" width="6" height="6"/><rect x="156" y="330" width="6" height="6"/>
+      <rect x="310" y="260" width="6" height="6"/><rect x="354" y="226" width="6" height="6"/><rect x="396" y="280" width="6" height="6"/><rect x="420" y="320" width="6" height="6"/><rect x="460" y="250" width="6" height="6"/>
     </g>
-    <g>
-      <path d="M150 292 q 40 -28 80 -30 q 40 2 80 30 z" fill="#FFFFFF"/>
-      <path d="M140 296 q 12 -6 20 -4 h 140 q 8 -2 20 4 l -6 6 h -168 z" fill="#FFFFFF"/>
-      <rect x="168" y="302" width="124" height="26" fill="#E8F0F8"/>
-      <rect x="182" y="308" width="16" height="20" fill="#7CA2C9"/><rect x="222" y="308" width="16" height="20" fill="#7CA2C9"/><rect x="262" y="308" width="16" height="20" fill="#7CA2C9"/>
+    <g fill="#F19156" opacity=".75"><rect x="66" y="340" width="6" height="6"/><rect x="326" y="310" width="6" height="6"/><rect x="470" y="300" width="6" height="6"/></g>
+    <g fill="#DCE8F3">
+      <rect x="226" y="150" width="9" height="250"/><rect x="214" y="196" width="33" height="15" rx="5"/><rect x="229" y="96" width="3" height="56"/>
     </g>
-    <path d="M10 330 H510 V354 a36 36 0 0 1 -36 36 H46 a36 36 0 0 1 -36 -36 Z" fill="url(#river)"/>
-    <path d="M60 352 h60 M180 364 h80 M320 350 h70 M420 368 h50" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".7"/>
-    <g transform="translate(410 300)"><circle r="20" fill="#FFFFFF"/><path d="M0 9 s-11 -6.5 -11 -13.5 c0 -3.6 2.7 -6 5.6 -6 2.4 0 4.2 1.4 5.4 3.4 1.2 -2 3 -3.4 5.4 -3.4 2.9 0 5.6 2.4 5.6 6 0 7 -11 13.5 -11 13.5z" fill="#E74587"/></g>
-    <g transform="translate(96 214)"><circle r="17" fill="#FFFFFF"/><path d="M-6 -6 l13 6 l-13 6 z" fill="#00558C"/></g>
+    <circle cx="230.5" cy="92" r="3.5" fill="#E74587"/>
+    <path d="M8 370 H512 V382 a30 30 0 0 1 -30 30 H38 a30 30 0 0 1 -30 -30 Z" fill="#0C2740"/>
+    <path d="M40 386 h60 M170 396 h80 M300 384 h70 M410 398 h50" stroke="#7CA2C9" stroke-width="2" stroke-linecap="round" opacity=".5"/>
+    <circle cx="380" cy="128" r="112" fill="url(#hGlow)"/>
+    <g transform="rotate(22 380 128)">
+      <rect x="368" y="168" width="24" height="150" rx="11" fill="#1B2733" stroke="rgba(255,255,255,.12)"/>
+      <rect x="364" y="166" width="32" height="14" rx="6" fill="#2A3A4A"/>
+    </g>
+    <circle cx="380" cy="128" r="50" fill="url(#hBall)"/>
+    <circle cx="380" cy="128" r="50" fill="none" stroke="#FFFFFF" stroke-opacity=".55" stroke-width="2"/>
+    <path d="M362 112 l36 32 M398 112 l-36 32" stroke="#FFFFFF" stroke-opacity=".7" stroke-width="5" stroke-linecap="round"/>
+    <path d="M352 104 a34 34 0 0 1 24 -14" stroke="#FFFFFF" stroke-opacity=".8" stroke-width="4" fill="none" stroke-linecap="round"/>
   </svg>`;
 
   KT.heroArt = HERO_ART;

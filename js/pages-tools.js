@@ -3,14 +3,28 @@
   "use strict";
   const { esc, data, icon } = KT;
 
-  // 預設匯率：臺灣銀行 2026/12/04 韓元現金牌告（買入約 0.0232、賣出約 0.0271）的中間值，僅供參考
-  const DEFAULT_RATE = { twdPerKrw: 0.0252, note: "臺灣銀行 2026/12/04 韓元現金牌告買入與賣出的中間值" };
   const BUDGET_CATS = ["交通", "住宿", "餐飲", "門票", "周邊／購物", "其他"];
+  const E = KT.engine;
 
   function getRate() {
-    const r = KT.load("rate", null);
-    return r && r.twdPerKrw > 0 ? r : { twdPerKrw: DEFAULT_RATE.twdPerKrw, custom: false };
+    const i = E.rateInfo();
+    return { twdPerKrw: i.value, custom: i.kind === "manual" };
   }
+  const when = (t) => { const d = new Date(t); return `${d.getFullYear()}/${d.getMonth() + 1}/${d.getDate()} ${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`; };
+  /* 一句話說明目前匯率從哪來 */
+  KT.rateLabel = function () {
+    const i = E.rateInfo();
+    if (i.kind === "manual") return "你自己設定的匯率";
+    if (i.kind === "auto") return `自動更新，來源 ${i.source}${i.updated ? "，資料時間 " + when(i.updated) : ""}`;
+    return i.failed ? "暫時抓不到最新匯率，先用內建參考值" : "內建參考值";
+  };
+  function rateStatus() {
+    const i = E.rateInfo();
+    if (i.kind === "manual") return `<b>目前用的是你自己輸入的匯率。</b>按「改回自動匯率」就會恢復成網路上的最新匯率。`;
+    if (i.kind === "auto") return `<b>已自動更新為最新匯率</b>（來源：<a href="${esc(i.link)}" target="_blank" rel="noopener">${i.source === "ExchangeRate-API" ? "Rates By Exchange Rate API" : esc(i.source)}</a>${i.updated ? "，資料時間 " + when(i.updated) : ""}；本機最後檢查 ${when(i.fetched)}）。網站每次開啟都會檢查，超過 12 小時就重新抓，不用自己調整。`;
+    return `<b>${i.failed ? "暫時抓不到最新匯率（可能是網路問題）" : "正在抓最新匯率…"}</b>，先用內建參考值：${esc(E.DEFAULT_RATE.note)}。`;
+  }
+  KT.on("rate:update", () => { if (location.hash.indexOf("#/tools") === 0 && KT.$("#rateStatus")) KT.render(); });
 
   KT.route("tools", function (view, [tab]) {
     tab = ["currency", "budget", "transport", "address"].includes(tab) ? tab : "currency";
@@ -39,11 +53,12 @@
         </div>
         <div class="quick-amts" aria-label="常用金額">${[1000, 5000, 10000, 50000, 100000].map((v) => `<button class="btn btn-ghost btn-sm" data-amt="${v}">₩${KT.fmt(v)}</button>`).join("")}</div>
         <div class="rate-line">
-          <label for="rate">匯率：1 韓元 =</label><input id="rate" type="number" step="0.0001" min="0" value="${r.twdPerKrw}"><span>新台幣</span>
+          <label for="rate">匯率：1 韓元 =</label><input id="rate" type="number" step="0.0001" min="0" value="${E.rateText(r.twdPerKrw)}"><span>新台幣</span>
           <span>（1 新台幣 ≈ <b id="inv"></b> 韓元）</span>
-          <button class="btn btn-ghost btn-sm" id="resetRate"${r.custom ? "" : " hidden"}>恢復預設</button>
+          <button class="btn btn-ghost btn-sm" id="resetRate"${r.custom ? "" : " hidden"}>改回自動匯率</button>
         </div>
-        <p class="muted small" style="margin-top:10px">預設匯率為${esc(DEFAULT_RATE.note)}，僅供估算。實際換匯請以銀行或換匯所當下牌告為準，你也可以自行修改匯率，網站會記住。</p>
+        <div class="notice notice-info small" style="margin-top:12px"><span id="rateStatus">${rateStatus()}</span></div>
+        <p class="muted small" style="margin-top:10px">這是國際市場的「中間價」。到銀行或換匯所換現金時，對方的賣出價通常會比這個再貴一些（各家不同），所以和你在銀行牌告看到的數字有小差距是正常的。想用銀行的實際價格估算，可以直接在上面輸入，網站會記住；按「改回自動匯率」就恢復自動更新。</p>
       </section>
       <section class="panel">
         <h2>${icon("info")}常見花費換算</h2>
@@ -52,7 +67,7 @@
       </section>
     </div>`;
     const krw = KT.$("#krw"), twd = KT.$("#twd"), rate = KT.$("#rate");
-    const rv = () => parseFloat(rate.value) || DEFAULT_RATE.twdPerKrw;
+    const rv = () => parseFloat(rate.value) || E.rate();
     const fromK = () => { twd.value = krw.value === "" ? "" : Math.round(parseFloat(krw.value) * rv() * 10) / 10; };
     const fromT = () => { krw.value = twd.value === "" ? "" : Math.round(parseFloat(twd.value) / rv()); };
     const examples = () => {
@@ -67,9 +82,10 @@
       if (!(v > 0)) { rate.value = getRate().twdPerKrw; return KT.toast("請輸入大於 0 的匯率"); }
       KT.save("rate", { twdPerKrw: v, custom: true });
       KT.$("#resetRate").hidden = false;
-      fromK(); examples(); KT.toast("已更新匯率");
+      KT.$("#rateStatus").innerHTML = rateStatus();
+      fromK(); examples(); KT.toast("已改用你輸入的匯率");
     });
-    KT.$("#resetRate").addEventListener("click", () => { KT.save("rate", null); rate.value = DEFAULT_RATE.twdPerKrw; KT.$("#resetRate").hidden = true; fromK(); examples(); });
+    KT.$("#resetRate").addEventListener("click", () => { KT.save("rate", null); KT.toast("已改回自動匯率"); KT.render(); E.fetchRate(true); });
     KT.$$("[data-amt]").forEach((b) => b.addEventListener("click", () => { krw.value = b.dataset.amt; fromK(); }));
     fromK(); examples();
   }
@@ -90,7 +106,7 @@
           <h2>${icon("wallet")}旅遊預算記帳</h2>
           <div class="trip-settings" style="grid-template-columns:1fr 2fr;margin-top:0">
             <div class="field"><label for="bTotal">總預算（韓元）</label><input id="bTotal" type="number" min="0" inputmode="numeric" value="${st.total || ""}" placeholder="例如 1000000"></div>
-            <div class="field"><label>&nbsp;</label><p class="muted small">金額以韓元記錄，旁邊自動換算新台幣（目前匯率 1 韓元 = ${rv} 新台幣，可在「韓元換算」修改）。</p></div>
+            <div class="field"><label>&nbsp;</label><p class="muted small">金額以韓元記錄，旁邊自動換算新台幣（目前匯率 1 韓元 ≈ ${E.rateText(rv)} 新台幣，${KT.rateLabel()}，可在「韓元換算」查看或修改）。</p></div>
           </div>
           <div class="budget-sum">
             <div class="sum-box"><span>總預算</span><b>₩${KT.fmt(st.total || 0)}</b><span>約 NT$ ${KT.fmt((st.total || 0) * rv)}</span></div>

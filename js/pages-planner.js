@@ -55,7 +55,8 @@
     <section class="hero">
       <div class="wrap hero-in">
         <div>
-          <h1><span class="ko" lang="ko">케이팝 성지순례 플래너</span>選好團體，<br>自動排好你的追星行程</h1>
+          <span class="hero-script" aria-hidden="true">K-pop Travel</span>
+          <h1><span class="ko" lang="ko">케이팝 성지순례 플래너</span>和喜歡的偶像，一起去更遠的地方<br>選好團體，自動排好你的追星行程</h1>
           <p class="hero-lead">告訴 K-Trip 想追哪些團、去幾天、預算多少，就會從偶像景點資料庫自動排出 3 套完整行程：每日時間表、路線順序、交通、用餐、住宿區域與費用估算，讓你比較後直接帶去韓國。</p>
           <div class="hero-cta">
             <a class="btn btn-xl" href="#/plan">${icon("calendar")}開始規劃我的追星之旅</a>
@@ -73,6 +74,12 @@
           .map(([ic, h, p]) => `<div class="step-tile"><span class="cat-ico">${icon(ic)}</span><h3>${h}</h3><p>${p}</p></div>`).join("")}
       </div>
       <section class="section">
+        <div class="section-head"><div><span class="eyebrow">Explore Korea</span><h2>探索韓國追星景點</h2><p>依四種景點類型瀏覽資料庫</p></div><a class="more-link" href="#/explore">看全部景點 →</a></div>
+        <div class="explore-cats">
+          ${data.categories.map((c) => `<a class="xcat cc-${c.id}" href="#/explore?c=${encodeURIComponent(c.id)}"><i class="x-dot" aria-hidden="true"></i><b>${esc(c.short)}</b><p>${esc(c.desc)}</p><em>${data.spots.filter((s) => s.categories.includes(c.id)).length} 個地點 →</em></a>`).join("")}
+        </div>
+      </section>
+      <section class="section">
         <div class="section-head"><div><h2>每套行程都包含</h2><p>不只是景點清單，而是可以照著走的完整規劃</p></div></div>
         <div class="feature-band">
           <div class="feature"><span class="f-ico">${icon("calendar")}</span><div><h3>每日時間表</h3><p>建議抵達時間、停留時間、午晚餐與休息時間，起點終點都是住宿。</p></div></div>
@@ -84,6 +91,10 @@
         <div class="notice notice-info">${icon("info")}<span>K-Trip 只會使用資料庫裡已收集的偶像景點，不會自己編造地點。移動時間、住宿與餐飲價格是依公開資料整理的估算，營業時間與活動資訊請出發前再確認。</span></div>
       </section>
     </div>`;
+    // 選用：放一張主視覺照片到 assets/hero.jpg，首頁就會自動改用照片當背景；沒有就用畫出來的夜景
+    const heroEl = view.querySelector(".hero"), img = new Image();
+    img.onload = () => { heroEl.style.setProperty("--hero-photo", "url(assets/hero.jpg)"); heroEl.classList.add("has-photo"); };
+    img.src = "assets/hero.jpg";
     window.scrollTo(0, 0);
   });
 
@@ -139,7 +150,7 @@
             <label class="fcheck"><input type="radio" name="wFlight" value="yes"${b.includesFlight ? " checked" : ""}> 包含機票</label>
             <div class="field" id="flightBox" style="margin-top:10px;max-width:320px" ${b.includesFlight ? "" : "hidden"}><label for="wFlightAmt">每人機票金額（請填你查到的價格，${b.currency === "KRW" ? "韓元" : "新台幣"}）</label><input id="wFlightAmt" type="number" min="0" value="${esc(d.flight)}"></div>
           </fieldset>
-          <p class="muted small" style="margin-top:10px">新台幣以 1 韓元 ≈ ${E.rate()} 新台幣換算，可在「旅遊工具」修改匯率。</p>
+          <p class="muted small" style="margin-top:10px">新台幣以 1 韓元 ≈ ${E.rateText()} 新台幣換算（${KT.rateLabel()}），可在「旅遊工具 → 韓元換算」查看或修改。</p>
         </div>
       </section>`;
     } else {
@@ -506,7 +517,7 @@
       const draw = () => {
         const q = dlg.querySelector("#psQ").value.trim();
         const list = alts.filter((a) => KT.matchQuery(a.s, q)).slice(0, 30);
-        dlg.querySelector("#psList").innerHTML = list.length ? list.map((a) => `<button type="button" class="pick" data-pick="${esc(a.s.id)}" style="text-align:left;background:#fff"><span><b>${esc(a.s.nameZh)}</b><small>${esc(a.s.groupNames.join("・"))}・${esc(E.placeLabel(a.w))}${a.sameZone && a.min < 99 ? `・移動約 ${a.min} 分` : ""}</small></span></button>`).join("")
+        dlg.querySelector("#psList").innerHTML = list.length ? list.map((a) => `<button type="button" class="pick" data-pick="${esc(a.s.id)}" style="text-align:left;background:var(--surface);color:var(--text)"><span><b>${esc(a.s.nameZh)}</b><small>${esc(a.s.groupNames.join("・"))}・${esc(E.placeLabel(a.w))}${a.sameZone && a.min < 99 ? `・移動約 ${a.min} 分` : ""}</small></span></button>`).join("")
           : '<p class="muted">沒有可加入的景點。可以回到第 1 步多選幾個團體。</p>';
         dlg.querySelectorAll("[data-pick]").forEach((b) => b.addEventListener("click", () => { KT.closeModal(); onPick(b.dataset.pick); }));
       };

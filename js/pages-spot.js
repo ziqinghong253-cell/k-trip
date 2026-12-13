@@ -100,6 +100,8 @@
     if (ca) ca.addEventListener("click", () => KT.copy(s.addressKo, "韓文地址"));
     KT.$("#addTrip").addEventListener("click", () => KT.mustAndPlan(s.id));
     const mb = KT.$("#spotMapBox"); if (mb) KT.map.spotMap(mb, s);
+    // 沒有照片的景點，試著把封面換成 Kakao 街景
+    if (KT.map.enabled() && !(s.images && s.images.length) && (s.addressKo || s.nameKo)) KT.map.roadview(KT.$(".spot-cover"), s);
     window.scrollTo(0, 0);
   });
 })();

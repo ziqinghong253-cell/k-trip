@@ -115,6 +115,28 @@
     }).catch((e) => { el.outerHTML = M.failHtml(e); list.innerHTML = ""; });
   };
 
+  /* 景點頁：Kakao 街景（地址附近實際拍攝的 360 度畫面）
+     找到街景就把上方的設計封面換成街景；找不到（或沒有金鑰、載入失敗）就維持原本封面。 */
+  M.roadview = function (coverEl, s) {
+    if (!coverEl) return;
+    M.load().then(() => M.locate(s)).then((c) => {
+      if (!c) return;
+      const kakao = window.kakao, pos = new kakao.maps.LatLng(c.lat, c.lng);
+      new kakao.maps.RoadviewClient().getNearestPanoId(pos, c.how === "address" ? 60 : 40, (panoId) => {
+        if (!panoId || !document.body.contains(coverEl)) return;
+        const wrap = document.createElement("div");
+        wrap.className = "rv-box";
+        wrap.innerHTML = `<div class="rv-view" aria-label="${esc(s.nameZh)} 附近的 Kakao 街景"></div>
+          <div class="rv-cap">${KT.icon("camera")}<span>Kakao 街景・這個地點附近的實景，可以拖曳轉動${c.how === "keyword" ? "（位置依名稱搜尋，可能有誤差）" : ""}</span></div>
+          <button type="button" class="btn btn-ghost btn-sm rv-back">看設計封面</button>`;
+        coverEl.replaceWith(wrap);
+        const rv = new kakao.maps.Roadview(wrap.querySelector(".rv-view"));
+        rv.setPanoId(panoId, pos);
+        wrap.querySelector(".rv-back").addEventListener("click", () => wrap.replaceWith(coverEl));
+      });
+    }).catch(() => {});
+  };
+
   /* 行程：一天的路線地圖（編號＋連線） */
   M.dayMap = function (el, ids) {
     el.innerHTML = '<p class="muted small" style="padding:14px">地圖載入中…</p>';

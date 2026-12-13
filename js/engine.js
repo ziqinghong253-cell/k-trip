@@ -522,7 +522,54 @@
   };
 
   /* ---------- 匯率 ---------- */
-  E.rate = () => { const r = KT.load("rate", null); return r && r.twdPerKrw > 0 ? r.twdPerKrw : 0.0252; };
+  /* 匯率來源優先順序：
+     1. 使用者自己輸入的匯率（旅遊工具 → 韓元換算），存在 rate
+     2. 網站開啟時自動抓的最新匯率，存在 rateAuto（12 小時內不重抓）
+     3. 都沒有時用內建預設值（臺灣銀行 2026/12/04 現金牌告中間值） */
+  E.DEFAULT_RATE = { twdPerKrw: 0.0252, note: "臺灣銀行 2026/12/04 韓元現金牌告買入與賣出的中間值" };
+  const RATE_SOURCES = [
+    { name: "ExchangeRate-API", link: "https://www.exchangerate-api.com", url: "https://open.er-api.com/v6/latest/KRW",
+      pick: (j) => j && j.result === "success" && j.rates && { v: j.rates.TWD, t: j.time_last_update_unix * 1000 } },
+    { name: "fawazahmed0 Currency API", link: "https://github.com/fawazahmed0/exchange-api", url: "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/krw.json",
+      pick: (j) => j && j.krw && { v: j.krw.twd, t: Date.parse(j.date + "T00:00:00Z") } },
+    { name: "fawazahmed0 Currency API", link: "https://github.com/fawazahmed0/exchange-api", url: "https://latest.currency-api.pages.dev/v1/currencies/krw.json",
+      pick: (j) => j && j.krw && { v: j.krw.twd, t: Date.parse(j.date + "T00:00:00Z") } },
+  ];
+  E.rateInfo = function () {
+    const m = KT.load("rate", null);
+    if (m && m.twdPerKrw > 0) return { value: m.twdPerKrw, kind: "manual" };
+    const a = KT.load("rateAuto", null);
+    if (a && a.twdPerKrw > 0) return { value: a.twdPerKrw, kind: "auto", source: a.source, link: a.link, updated: a.updated, fetched: a.fetched };
+    return { value: E.DEFAULT_RATE.twdPerKrw, kind: "default", failed: E.rateFailed };
+  };
+  E.rate = () => E.rateInfo().value;
+  E.rateText = (v) => String(Number((v == null ? E.rate() : v).toPrecision(4)));
+  E.rateFailed = false;
+  E.fetchRate = async function (force) {
+    const a = KT.load("rateAuto", null);
+    if (!force && a && a.fetched && Date.now() - a.fetched < 12 * 3600 * 1000) return true;
+    if (typeof fetch !== "function") { E.rateFailed = true; return false; }
+    for (const src of RATE_SOURCES) {
+      try {
+        const ctrl = typeof AbortController === "function" ? new AbortController() : null;
+        const timer = ctrl && setTimeout(() => ctrl.abort(), 8000);
+        const res = await fetch(src.url, { cache: "no-store", signal: ctrl && ctrl.signal });
+        if (timer) clearTimeout(timer);
+        if (!res.ok) continue;
+        const got = src.pick(await res.json());
+        // 合理範圍檢查：1 韓元換新台幣應該在 0.005～0.1 之間，超出就當作抓錯
+        if (!got || !(got.v > 0.005 && got.v < 0.1)) continue;
+        KT.save("rateAuto", { twdPerKrw: got.v, source: src.name, link: src.link, updated: isFinite(got.t) ? got.t : null, fetched: Date.now() });
+        E.rateFailed = false;
+        KT.emit("rate:update");
+        return true;
+      } catch (e) { /* 換下一個來源 */ }
+    }
+    E.rateFailed = true;
+    KT.emit("rate:update");
+    return false;
+  };
+  E.fetchRate();
   E.toKRW = (amt, cur) => (cur === "KRW" ? amt : amt / E.rate());
   E.toTWD = (krw) => krw * E.rate();
   E.budgetKRW = function (input) {
