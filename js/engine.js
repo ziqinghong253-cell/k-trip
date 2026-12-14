@@ -101,7 +101,7 @@
     data.spots.forEach((s) => {
       if (!inGroups(s) && !must.has(s.id)) return;
       const w = E.where(s);
-      if (!w) { out.unroutable.push({ s, why: "Excel 沒有地址與區域，無法排入路線" }); return; }
+      if (!w) { out.unroutable.push({ s, why: "缺地址，或所在地區的交通資訊尚未整理，無法排入路線" }); return; }
       if (areas.length && !must.has(s.id) && !areas.includes(E.areaKey(w)) && !areas.includes(w.zone)) { out.outOfArea.push(s); return; }
       out.ok.push({ s, w, must: must.has(s.id) });
     });

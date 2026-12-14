@@ -38,6 +38,7 @@ window.KTRIP_DATA = {
   "忠清南道",
   "慶尚南道",
   "全羅南道",
+  "大邱",
   "釜山",
   "濟州"
  ],
@@ -46,7 +47,7 @@ window.KTRIP_DATA = {
    "id": "rescene",
    "name": "RESCENE",
    "order": 1,
-   "count": 13,
+   "count": 18,
    "members": []
   },
   {
@@ -88,7 +89,7 @@ window.KTRIP_DATA = {
    "id": "bts",
    "name": "BTS",
    "order": 7,
-   "count": 14,
+   "count": 12,
    "members": []
   },
   {
@@ -114,14 +115,14 @@ window.KTRIP_DATA = {
    "region": "巨濟市 德浦洞",
    "area": "慶尚南道",
    "cost": "0",
-   "addressKo": "",
-   "kakaoUrl": "",
+   "addressKo": "경상남도 거제시 덕포5길 32-4",
+   "kakaoUrl": "https://kko.to/oqKBlnBg1Y",
    "loc": {
     "city": "거제시",
     "district": "",
-    "approx": true
+    "approx": false
    },
-   "kakaoValid": null,
+   "kakaoValid": true,
    "updated": "",
    "images": [],
    "videos": [],
@@ -209,9 +210,9 @@ window.KTRIP_DATA = {
    "id": "sceebad28",
    "nameZh": "巨濟植物園",
    "nameKo": "거제식물원 정글돔",
-   "region": "巨濟市 巨濟面",
+   "region": "慶尚南道 巨濟市 巨濟面",
    "area": "慶尚南道",
-   "cost": "",
+   "cost": "一般票價為成人 5,000 韓元、青少年 4,000 韓元、兒童 3,000 韓元（7 歲以下、65 歲以上長者及特定符合資格者可享免費",
    "addressKo": "경남 거제시 거제남서로 3595",
    "kakaoUrl": "https://place.map.kakao.com/1330723003",
    "loc": {
@@ -230,7 +231,7 @@ window.KTRIP_DATA = {
      "type": "拍攝地",
      "note": "",
      "source": "",
-     "cost": "",
+     "cost": "一般票價為成人 5,000 韓元、青少年 4,000 韓元、兒童 3,000 韓元（7 歲以下、65 歲以上長者及特定符合資格者可享免費",
      "categories": [
       "mv"
      ],
@@ -258,17 +259,17 @@ window.KTRIP_DATA = {
    "id": "sbd12ae3a",
    "nameZh": "海金剛",
    "nameKo": "해금강",
-   "region": "巨濟市 南部面",
+   "region": "慶尚南道 巨濟市 南部面 乫串里",
    "area": "慶尚南道",
-   "cost": "",
-   "addressKo": "",
-   "kakaoUrl": "",
+   "cost": "視遊覽方式而定",
+   "addressKo": "경상남도 거제시 남부면 갈곶리 산1",
+   "kakaoUrl": "https://kko.to/vOXBPB64Pa",
    "loc": {
     "city": "거제시",
     "district": "",
-    "approx": true
+    "approx": false
    },
-   "kakaoValid": null,
+   "kakaoValid": true,
    "updated": "",
    "images": [],
    "videos": [],
@@ -279,7 +280,7 @@ window.KTRIP_DATA = {
      "type": "拍攝地",
      "note": "",
      "source": "",
-     "cost": "",
+     "cost": "視遊覽方式而定",
      "categories": [
       "mv"
      ],
@@ -307,17 +308,17 @@ window.KTRIP_DATA = {
    "id": "sf0446d00",
    "nameZh": "巨濟全景纜車",
    "nameKo": "거제 파노라마 케이블카",
-   "region": "巨濟市 東部面",
+   "region": "慶尚南道 巨濟市 東部面",
    "area": "慶尚南道",
-   "cost": "",
-   "addressKo": "",
-   "kakaoUrl": "",
+   "cost": "成人一般往返約 17,000 ₩、水晶往返約 21,000 ₩",
+   "addressKo": "경상남도 거제시 동부면 거제중앙로 288",
+   "kakaoUrl": "https://kko.to/ag0ypC8rtV",
    "loc": {
     "city": "거제시",
     "district": "",
-    "approx": true
+    "approx": false
    },
-   "kakaoValid": null,
+   "kakaoValid": true,
    "updated": "",
    "images": [],
    "videos": [],
@@ -328,7 +329,7 @@ window.KTRIP_DATA = {
      "type": "拍攝地",
      "note": "",
      "source": "",
-     "cost": "",
+     "cost": "成人一般往返約 17,000 ₩、水晶往返約 21,000 ₩",
      "categories": [
       "mv"
      ],
@@ -356,17 +357,17 @@ window.KTRIP_DATA = {
    "id": "s2c13360a",
    "nameZh": "東部水庫",
    "nameKo": "동부저수지",
-   "region": "巨濟市 東部面",
+   "region": "慶尚南道 巨濟市 東部面 九川里",
    "area": "慶尚南道",
    "cost": "0",
-   "addressKo": "",
-   "kakaoUrl": "",
+   "addressKo": "경상남도 거제시 동부면 구천리",
+   "kakaoUrl": "https://kko.to/Lmiii95L0P",
    "loc": {
     "city": "거제시",
     "district": "",
-    "approx": true
+    "approx": false
    },
-   "kakaoValid": null,
+   "kakaoValid": true,
    "updated": "",
    "images": [],
    "videos": [],
@@ -402,20 +403,20 @@ window.KTRIP_DATA = {
    ]
   },
   {
-   "id": "s6fee48a4",
-   "nameZh": "Maemi Castle",
+   "id": "s635b1a25",
+   "nameZh": "蟬城",
    "nameKo": "매미성",
-   "region": "巨濟市 長木面",
+   "region": "慶尚南道 巨濟市 長木面",
    "area": "慶尚南道",
    "cost": "0",
-   "addressKo": "",
-   "kakaoUrl": "",
+   "addressKo": "경상남도 거제시 장목면 복항길 29",
+   "kakaoUrl": "https://kko.to/HgOqmkBlHi",
    "loc": {
     "city": "거제시",
     "district": "",
-    "approx": true
+    "approx": false
    },
-   "kakaoValid": null,
+   "kakaoValid": true,
    "updated": "",
    "images": [],
    "videos": [],
@@ -457,14 +458,14 @@ window.KTRIP_DATA = {
    "region": "全羅南道順天市",
    "area": "全羅南道",
    "cost": "成人約 10,000 韓元、青少年／軍人約 7,000 韓元、兒童約 5,000 韓元",
-   "addressKo": "南韓 Suncheon-si, Suncheonman-gil, 513-25 전남광주통합특별시（전라남도 순천시 순천만길 513-25）",
-   "kakaoUrl": "",
+   "addressKo": "전남광주통합특별시（전라남도 순천시 순천만길 513-25）",
+   "kakaoUrl": "https://kko.to/TbBBPGhqRQ",
    "loc": {
     "city": "순천시",
     "district": "",
     "approx": false
    },
-   "kakaoValid": null,
+   "kakaoValid": true,
    "updated": "",
    "images": [],
    "videos": [],
@@ -498,20 +499,20 @@ window.KTRIP_DATA = {
    ]
   },
   {
-   "id": "sddebcb03",
-   "nameZh": "Suwon Traditional Culture Center",
+   "id": "se7715cc6",
+   "nameZh": "水原傳統文化館",
    "nameKo": "수원전통문화관",
-   "region": "水原市 行宮洞一帶",
+   "region": "京畿道 水原市 八達區 長安洞",
    "area": "京畿道",
-   "cost": "",
-   "addressKo": "",
-   "kakaoUrl": "",
+   "cost": "免費",
+   "addressKo": "경기도 수원시 팔달구 정조로 893",
+   "kakaoUrl": "https://kko.to/eHWQsZD56C",
    "loc": {
     "city": "수원시",
     "district": "",
-    "approx": true
+    "approx": false
    },
-   "kakaoValid": null,
+   "kakaoValid": true,
    "updated": "",
    "images": [],
    "videos": [],
@@ -522,7 +523,7 @@ window.KTRIP_DATA = {
      "type": "拍攝地",
      "note": "",
      "source": "",
-     "cost": "",
+     "cost": "免費",
      "categories": [
       "mv"
      ],
@@ -549,14 +550,18 @@ window.KTRIP_DATA = {
   {
    "id": "s5576840c",
    "nameZh": "The MUZE娛樂",
-   "nameKo": "",
-   "region": "",
-   "area": "",
-   "cost": "0",
-   "addressKo": "",
-   "kakaoUrl": "",
-   "loc": null,
-   "kakaoValid": null,
+   "nameKo": "더뮤즈엔터테인먼트（The Muze Entertainment）",
+   "region": "首爾特別市 江南區 新沙洞",
+   "area": "首爾",
+   "cost": "",
+   "addressKo": "서울특별시 강남구 논현로151길 30-8",
+   "kakaoUrl": "https://kko.to/BYOOfW_iSY",
+   "loc": {
+    "city": "서울",
+    "district": "강남구",
+    "approx": false
+   },
+   "kakaoValid": true,
    "updated": "",
    "images": [],
    "videos": [],
@@ -565,9 +570,9 @@ window.KTRIP_DATA = {
     {
      "group": "rescene",
      "type": "公司",
-     "note": "",
+     "note": "僅能在外面看",
      "source": "",
-     "cost": "0",
+     "cost": "",
      "categories": [
       "official"
      ],
@@ -590,16 +595,20 @@ window.KTRIP_DATA = {
    ]
   },
   {
-   "id": "s84ed3ecd",
-   "nameZh": "天長地久咖啡廳",
-   "nameKo": "",
-   "region": "",
-   "area": "",
-   "cost": "",
-   "addressKo": "",
-   "kakaoUrl": "",
-   "loc": null,
-   "kakaoValid": null,
+   "id": "s4f2a834e",
+   "nameZh": "cbell咖啡廳",
+   "nameKo": "씨벨커피",
+   "region": "首爾特別市 江南區 論峴洞",
+   "area": "首爾",
+   "cost": "依餐點計價",
+   "addressKo": "서울특별시 강남구 논현로136길 26 1",
+   "kakaoUrl": "https://kko.to/GyQsgt64J4",
+   "loc": {
+    "city": "서울",
+    "district": "강남구",
+    "approx": false
+   },
+   "kakaoValid": true,
    "updated": "",
    "images": [],
    "videos": [],
@@ -610,7 +619,7 @@ window.KTRIP_DATA = {
      "type": "拍攝地",
      "note": "",
      "source": "",
-     "cost": "",
+     "cost": "依餐點計價",
      "categories": [
       "mv"
      ],
@@ -637,14 +646,18 @@ window.KTRIP_DATA = {
   {
    "id": "s505f118a",
    "nameZh": "1209咖啡廳",
-   "nameKo": "",
-   "region": "",
-   "area": "",
-   "cost": "",
-   "addressKo": "",
-   "kakaoUrl": "",
-   "loc": null,
-   "kakaoValid": null,
+   "nameKo": "카페 1209",
+   "region": "首爾特別市 江南區 論峴洞",
+   "area": "首爾",
+   "cost": "依餐點計價",
+   "addressKo": "서울특별시 강남구 언주로 709 송암빌딩 1층",
+   "kakaoUrl": "https://kko.to/672KKKbxyu",
+   "loc": {
+    "city": "서울",
+    "district": "강남구",
+    "approx": false
+   },
+   "kakaoValid": true,
    "updated": "",
    "images": [],
    "videos": [],
@@ -655,7 +668,7 @@ window.KTRIP_DATA = {
      "type": "拍攝地",
      "note": "",
      "source": "",
-     "cost": "",
+     "cost": "依餐點計價",
      "categories": [
       "mv"
      ],
@@ -680,16 +693,20 @@ window.KTRIP_DATA = {
    ]
   },
   {
-   "id": "s70feefa4",
-   "nameZh": "ssiyadeu",
-   "nameKo": "",
-   "region": "",
-   "area": "",
-   "cost": "",
-   "addressKo": "",
-   "kakaoUrl": "",
-   "loc": null,
-   "kakaoValid": null,
+   "id": "s84ed3ecd",
+   "nameZh": "天長地久咖啡廳",
+   "nameKo": "천장지구 서울",
+   "region": "首爾特別市 江南區 論峴洞／狎鷗亭一帶",
+   "area": "首爾",
+   "cost": "依餐點計價",
+   "addressKo": "서울특별시 강남구 언주로150길 51 2층",
+   "kakaoUrl": "https://kko.to/tUWw7jrlLS",
+   "loc": {
+    "city": "서울",
+    "district": "강남구",
+    "approx": false
+   },
+   "kakaoValid": true,
    "updated": "",
    "images": [],
    "videos": [],
@@ -697,25 +714,266 @@ window.KTRIP_DATA = {
    "links": [
     {
      "group": "rescene",
-     "type": "",
+     "type": "ig上發過",
      "note": "",
      "source": "",
-     "cost": "",
-     "categories": [],
-     "typePending": true,
-     "relation": "Excel「類型」欄空白",
+     "cost": "依餐點計價",
+     "categories": [
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
      "row": 14
     }
    ],
    "rows": [
     14
    ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "rescene"
+   ]
+  },
+  {
+   "id": "s7bc9858c",
+   "nameZh": "High1 Water World",
+   "nameKo": "하이원 워터월드",
+   "region": "江原道",
+   "area": "江原道",
+   "cost": "0",
+   "addressKo": "강원특별자치도 정선군 사북읍 하이원길 175",
+   "kakaoUrl": "https://kko.to/5HQ1CJuKvT",
+   "loc": {
+    "city": "정선군",
+    "district": "",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "rescene",
+     "type": "拍攝地",
+     "note": "",
+     "source": "",
+     "cost": "0",
+     "categories": [
+      "mv"
+     ],
+     "typePending": true,
+     "relation": "Excel 只寫「拍攝地」，尚未確認是 MV 還是節目",
+     "row": 15
+    }
+   ],
+   "rows": [
+    15
+   ],
    "flags": [
     "類型待確認"
    ],
    "dupes": [],
    "merged": false,
-   "categories": [],
+   "categories": [
+    "mv"
+   ],
+   "groups": [
+    "rescene"
+   ]
+  },
+  {
+   "id": "s691e4d8a",
+   "nameZh": "Palhyun Wetland",
+   "nameKo": "팔현습지",
+   "region": "大邱廣域市東區",
+   "area": "大邱",
+   "cost": "0",
+   "addressKo": "대구광역시 동구 화랑로 일대",
+   "kakaoUrl": "https://kko.to/TWuQo05WGx",
+   "loc": null,
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "rescene",
+     "type": "專輯取景地",
+     "note": "",
+     "source": "",
+     "cost": "0",
+     "categories": [
+      "mv"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 16
+    }
+   ],
+   "rows": [
+    16
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "mv"
+   ],
+   "groups": [
+    "rescene"
+   ]
+  },
+  {
+   "id": "s123bf985",
+   "nameZh": "Butter & Cup",
+   "nameKo": "버터앤컵",
+   "region": "巨濟市古縣洞",
+   "area": "慶尚南道",
+   "cost": "依餐點計價",
+   "addressKo": "경상남도 거제시 중곡1로 38",
+   "kakaoUrl": "https://kko.to/wiB_tBfz0y",
+   "loc": {
+    "city": "거제시",
+    "district": "",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "rescene",
+     "type": "拍攝地",
+     "note": "",
+     "source": "",
+     "cost": "依餐點計價",
+     "categories": [
+      "mv"
+     ],
+     "typePending": true,
+     "relation": "Excel 只寫「拍攝地」，尚未確認是 MV 還是節目",
+     "row": 17
+    }
+   ],
+   "rows": [
+    17
+   ],
+   "flags": [
+    "類型待確認"
+   ],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "mv"
+   ],
+   "groups": [
+    "rescene"
+   ]
+  },
+  {
+   "id": "s5877dbe4",
+   "nameZh": "Seayard",
+   "nameKo": "씨야드",
+   "region": "慶尚南道 巨濟市 巨濟面",
+   "area": "慶尚南道",
+   "cost": "依餐點計價",
+   "addressKo": "경상남도 거제시 거제면 거제남서로 3613-70",
+   "kakaoUrl": "https://kko.to/ybnWLuM6_T",
+   "loc": {
+    "city": "거제시",
+    "district": "",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "rescene",
+     "type": "拍攝地",
+     "note": "",
+     "source": "",
+     "cost": "依餐點計價",
+     "categories": [
+      "mv"
+     ],
+     "typePending": true,
+     "relation": "Excel 只寫「拍攝地」，尚未確認是 MV 還是節目",
+     "row": 18
+    }
+   ],
+   "rows": [
+    18
+   ],
+   "flags": [
+    "類型待確認"
+   ],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "mv"
+   ],
+   "groups": [
+    "rescene"
+   ]
+  },
+  {
+   "id": "s36ab010a",
+   "nameZh": "O's Suwon",
+   "nameKo": "오스수원",
+   "region": "京畿道 水原市 八達區 南水洞",
+   "area": "京畿道",
+   "cost": "依餐點計價",
+   "addressKo": "경기도 수원시 팔달구 창룡대로 58, 1층",
+   "kakaoUrl": "https://kko.to/eWl9F0c9gW",
+   "loc": {
+    "city": "수원시",
+    "district": "",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "rescene",
+     "type": "拍攝地",
+     "note": "",
+     "source": "",
+     "cost": "依餐點計價",
+     "categories": [
+      "mv"
+     ],
+     "typePending": true,
+     "relation": "Excel 只寫「拍攝地」，尚未確認是 MV 還是節目",
+     "row": 19
+    }
+   ],
+   "rows": [
+    19
+   ],
+   "flags": [
+    "類型待確認"
+   ],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "mv"
+   ],
    "groups": [
     "rescene"
    ]
@@ -751,11 +1009,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": true,
      "relation": "「wvs」推測為 Weverse，待確認",
-     "row": 17
+     "row": 22
     }
    ],
    "rows": [
-    17
+    22
    ],
    "flags": [
     "類型待確認"
@@ -800,11 +1058,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 18
+     "row": 23
     }
    ],
    "rows": [
-    18
+    23
    ],
    "flags": [],
    "dupes": [],
@@ -847,11 +1105,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 19
+     "row": 24
     }
    ],
    "rows": [
-    19
+    24
    ],
    "flags": [],
    "dupes": [],
@@ -894,11 +1152,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 20
+     "row": 25
     }
    ],
    "rows": [
-    20
+    25
    ],
    "flags": [],
    "dupes": [],
@@ -941,11 +1199,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 21
+     "row": 26
     }
    ],
    "rows": [
-    21
+    26
    ],
    "flags": [],
    "dupes": [],
@@ -988,11 +1246,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 22
+     "row": 27
     }
    ],
    "rows": [
-    22
+    27
    ],
    "flags": [],
    "dupes": [],
@@ -1035,11 +1293,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 23
+     "row": 28
     }
    ],
    "rows": [
-    23
+    28
    ],
    "flags": [],
    "dupes": [],
@@ -1082,11 +1340,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 24
+     "row": 29
     }
    ],
    "rows": [
-    24
+    29
    ],
    "flags": [],
    "dupes": [],
@@ -1129,11 +1387,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 25
+     "row": 30
     }
    ],
    "rows": [
-    25
+    30
    ],
    "flags": [],
    "dupes": [],
@@ -1176,11 +1434,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 26
+     "row": 31
     }
    ],
    "rows": [
-    26
+    31
    ],
    "flags": [],
    "dupes": [],
@@ -1223,11 +1481,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 28
+     "row": 33
     }
    ],
    "rows": [
-    28
+    33
    ],
    "flags": [],
    "dupes": [],
@@ -1270,11 +1528,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": true,
      "relation": "公開的偶像主題地標",
-     "row": 29
+     "row": 34
     }
    ],
    "rows": [
-    29
+    34
    ],
    "flags": [
     "類型待確認"
@@ -1319,11 +1577,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": true,
      "relation": "Excel 只寫「餐廳」，與偶像的關聯待確認",
-     "row": 30
+     "row": 35
     }
    ],
    "rows": [
-    30
+    35
    ],
    "flags": [
     "類型待確認"
@@ -1368,11 +1626,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 31
+     "row": 36
     }
    ],
    "rows": [
-    31
+    36
    ],
    "flags": [],
    "dupes": [],
@@ -1415,11 +1673,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 32
+     "row": 37
     }
    ],
    "rows": [
-    32
+    37
    ],
    "flags": [],
    "dupes": [],
@@ -1462,11 +1720,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 33
+     "row": 38
     }
    ],
    "rows": [
-    33
+    38
    ],
    "flags": [],
    "dupes": [],
@@ -1509,11 +1767,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 34
+     "row": 39
     }
    ],
    "rows": [
-    34
+    39
    ],
    "flags": [],
    "dupes": [],
@@ -1556,11 +1814,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 35
+     "row": 40
     }
    ],
    "rows": [
-    35
+    40
    ],
    "flags": [],
    "dupes": [],
@@ -1604,11 +1862,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 36
+     "row": 41
     }
    ],
    "rows": [
-    36
+    41
    ],
    "flags": [],
    "dupes": [],
@@ -1652,11 +1910,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 37
+     "row": 42
     }
    ],
    "rows": [
-    37
+    42
    ],
    "flags": [],
    "dupes": [],
@@ -1699,11 +1957,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 38
+     "row": 43
     }
    ],
    "rows": [
-    38
+    43
    ],
    "flags": [],
    "dupes": [],
@@ -1746,11 +2004,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 39
+     "row": 44
     }
    ],
    "rows": [
-    39
+    44
    ],
    "flags": [],
    "dupes": [],
@@ -1793,11 +2051,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 40
+     "row": 45
     }
    ],
    "rows": [
-    40
+    45
    ],
    "flags": [],
    "dupes": [],
@@ -1840,11 +2098,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 42
+     "row": 47
     }
    ],
    "rows": [
-    42
+    47
    ],
    "flags": [],
    "dupes": [],
@@ -1887,11 +2145,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 43
+     "row": 48
     }
    ],
    "rows": [
-    43
+    48
    ],
    "flags": [],
    "dupes": [],
@@ -1934,11 +2192,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 44
+     "row": 49
     }
    ],
    "rows": [
-    44
+    49
    ],
    "flags": [],
    "dupes": [],
@@ -1981,11 +2239,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 45
+     "row": 50
     }
    ],
    "rows": [
-    45
+    50
    ],
    "flags": [],
    "dupes": [],
@@ -2028,11 +2286,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 47
+     "row": 52
     }
    ],
    "rows": [
-    47
+    52
    ],
    "flags": [],
    "dupes": [],
@@ -2075,7 +2333,7 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 48
+     "row": 53
     },
     {
      "group": "day6",
@@ -2088,12 +2346,12 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 54
+     "row": 59
     }
    ],
    "rows": [
-    48,
-    54
+    53,
+    59
    ],
    "flags": [],
    "dupes": [],
@@ -2138,11 +2396,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 52
+     "row": 57
     }
    ],
    "rows": [
-    52
+    57
    ],
    "flags": [],
    "dupes": [],
@@ -2185,11 +2443,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 53
+     "row": 58
     }
    ],
    "rows": [
-    53
+    58
    ],
    "flags": [],
    "dupes": [],
@@ -2232,11 +2490,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 55
+     "row": 60
     }
    ],
    "rows": [
-    55
+    60
    ],
    "flags": [],
    "dupes": [],
@@ -2256,13 +2514,13 @@ window.KTRIP_DATA = {
    "area": "首爾",
    "cost": "免費（僅限外部拍照）",
    "addressKo": "서울 용산구 한강대로 42",
-   "kakaoUrl": "",
+   "kakaoUrl": "https://place.map.kakao.com/14825756",
    "loc": {
     "city": "서울",
     "district": "용산구",
     "approx": false
    },
-   "kakaoValid": null,
+   "kakaoValid": true,
    "updated": "",
    "images": [],
    "videos": [],
@@ -2279,11 +2537,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 57
+     "row": 62
     }
    ],
    "rows": [
-    57
+    62
    ],
    "flags": [],
    "dupes": [],
@@ -2303,13 +2561,13 @@ window.KTRIP_DATA = {
    "area": "首爾",
    "cost": "低消一杯飲品（約 4,500–6,500 韓元）",
    "addressKo": "서울 용산구 한강대로10길 11-21",
-   "kakaoUrl": "",
+   "kakaoUrl": "https://place.map.kakao.com/1781951799",
    "loc": {
     "city": "서울",
     "district": "용산구",
     "approx": false
    },
-   "kakaoValid": null,
+   "kakaoValid": true,
    "updated": "",
    "images": [],
    "videos": [],
@@ -2326,11 +2584,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": true,
      "relation": "粉絲主題店，並非成員親自造訪",
-     "row": 58
+     "row": 63
     }
    ],
    "rows": [
-    58
+    63
    ],
    "flags": [
     "類型待確認"
@@ -2351,14 +2609,14 @@ window.KTRIP_DATA = {
    "region": "首爾龍山區",
    "area": "首爾",
    "cost": "依餐點計費（約 4,000–10,000 韓元）",
-   "addressKo": "서울 용산구 한강대로15길 19-19",
-   "kakaoUrl": "",
+   "addressKo": "서울 용산구 한강대로 58 1층",
+   "kakaoUrl": "https://place.map.kakao.com/794071764",
    "loc": {
     "city": "서울",
     "district": "용산구",
     "approx": false
    },
-   "kakaoValid": null,
+   "kakaoValid": true,
    "updated": "",
    "images": [],
    "videos": [],
@@ -2375,11 +2633,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": true,
      "relation": "Excel 未寫明與偶像的關聯",
-     "row": 59
+     "row": 64
     }
    ],
    "rows": [
-    59
+    64
    ],
    "flags": [
     "類型待確認"
@@ -2401,13 +2659,13 @@ window.KTRIP_DATA = {
    "area": "首爾",
    "cost": "常設展免費（特展需購票）",
    "addressKo": "서울 용산구 서빙고로 137",
-   "kakaoUrl": "",
+   "kakaoUrl": "https://place.map.kakao.com/8830150",
    "loc": {
     "city": "서울",
     "district": "용산구",
     "approx": false
    },
-   "kakaoValid": null,
+   "kakaoValid": true,
    "updated": "",
    "images": [],
    "videos": [],
@@ -2424,11 +2682,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 60
+     "row": 65
     }
    ],
    "rows": [
-    60
+    65
    ],
    "flags": [],
    "dupes": [],
@@ -2447,14 +2705,14 @@ window.KTRIP_DATA = {
    "region": "首爾永登浦區（漢江周邊）",
    "area": "首爾",
    "cost": "免費",
-   "addressKo": "서울 영등포구 여의동로 330",
-   "kakaoUrl": "",
+   "addressKo": "서울 영등포구 여의도동 85-6",
+   "kakaoUrl": "https://place.map.kakao.com/1670330171",
    "loc": {
     "city": "서울",
     "district": "영등포구",
     "approx": false
    },
-   "kakaoValid": null,
+   "kakaoValid": true,
    "updated": "",
    "images": [],
    "videos": [],
@@ -2471,11 +2729,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": true,
      "relation": "粉絲紀念地點，並非成員親自造訪",
-     "row": 61
+     "row": 66
     }
    ],
    "rows": [
-    61
+    66
    ],
    "flags": [
     "類型待確認"
@@ -2493,53 +2751,6 @@ window.KTRIP_DATA = {
    ]
   },
   {
-   "id": "s987351cd",
-   "nameZh": "押忍！！日式蒸籠料理 汝矣島店",
-   "nameKo": "오쓰세이로무시 여의도점",
-   "region": "首爾永登浦區（漢江周邊）",
-   "area": "首爾",
-   "cost": "依餐點計費（午間約 15,000–25,000 韓元起）",
-   "addressKo": "서울 영등포구 국제금융로8길 25",
-   "kakaoUrl": "",
-   "loc": {
-    "city": "서울",
-    "district": "영등포구",
-    "approx": false
-   },
-   "kakaoValid": null,
-   "updated": "",
-   "images": [],
-   "videos": [],
-   "members": [],
-   "links": [
-    {
-     "group": "bts",
-     "type": "Jin 與哥哥共同經營的日式蒸籠料理餐廳",
-     "note": "",
-     "source": "",
-     "cost": "依餐點計費（午間約 15,000–25,000 韓元起）",
-     "categories": [
-      "same"
-     ],
-     "typePending": false,
-     "relation": "",
-     "row": 62
-    }
-   ],
-   "rows": [
-    62
-   ],
-   "flags": [],
-   "dupes": [],
-   "merged": false,
-   "categories": [
-    "same"
-   ],
-   "groups": [
-    "bts"
-   ]
-  },
-  {
    "id": "s462757c9",
    "nameZh": "首爾林「BTS 紀念長椅」",
    "nameKo": "서울숲",
@@ -2547,13 +2758,13 @@ window.KTRIP_DATA = {
    "area": "首爾",
    "cost": "免費",
    "addressKo": "서울 성동구 뚝섬로 273",
-   "kakaoUrl": "",
+   "kakaoUrl": "https://place.map.kakao.com/11331488",
    "loc": {
     "city": "서울",
     "district": "성동구",
     "approx": false
    },
-   "kakaoValid": null,
+   "kakaoValid": true,
    "updated": "",
    "images": [],
    "videos": [],
@@ -2570,11 +2781,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": true,
      "relation": "粉絲紀念地點，並非成員親自造訪",
-     "row": 63
+     "row": 68
     }
    ],
    "rows": [
-    63
+    68
    ],
    "flags": [
     "類型待確認"
@@ -2596,13 +2807,13 @@ window.KTRIP_DATA = {
    "area": "首爾",
    "cost": "一人~₩9,000–₩15,000",
    "addressKo": "서울 강남구 도산대로28길 14",
-   "kakaoUrl": "",
+   "kakaoUrl": "https://place.map.kakao.com/16037952",
    "loc": {
     "city": "서울",
     "district": "강남구",
     "approx": false
    },
-   "kakaoValid": null,
+   "kakaoValid": true,
    "updated": "",
    "images": [],
    "videos": [],
@@ -2619,11 +2830,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 64
+     "row": 69
     }
    ],
    "rows": [
-    64
+    69
    ],
    "flags": [],
    "dupes": [],
@@ -2643,13 +2854,13 @@ window.KTRIP_DATA = {
    "area": "首爾",
    "cost": "免費",
    "addressKo": "서울 강남구 도산대로16길 13-20",
-   "kakaoUrl": "",
+   "kakaoUrl": "https://place.map.kakao.com/23901827",
    "loc": {
     "city": "서울",
     "district": "강남구",
     "approx": false
    },
-   "kakaoValid": null,
+   "kakaoValid": true,
    "updated": "",
    "images": [],
    "videos": [],
@@ -2666,11 +2877,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 65
+     "row": 70
     }
    ],
    "rows": [
-    65
+    70
    ],
    "flags": [],
    "dupes": [],
@@ -2690,13 +2901,13 @@ window.KTRIP_DATA = {
    "area": "首爾",
    "cost": "一人~₩2,000–₩10,000",
    "addressKo": "서울 강남구 논현로149길 50",
-   "kakaoUrl": "",
+   "kakaoUrl": "https://place.map.kakao.com/23614691",
    "loc": {
     "city": "서울",
     "district": "강남구",
     "approx": false
    },
-   "kakaoValid": null,
+   "kakaoValid": true,
    "updated": "",
    "images": [],
    "videos": [],
@@ -2713,11 +2924,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 66
+     "row": 71
     }
    ],
    "rows": [
-    66
+    71
    ],
    "flags": [],
    "dupes": [],
@@ -2737,13 +2948,13 @@ window.KTRIP_DATA = {
    "area": "首爾",
    "cost": "免費",
    "addressKo": "서울 강남구 논현동 40-26",
-   "kakaoUrl": "",
+   "kakaoUrl": "https://place.map.kakao.com/10862950",
    "loc": {
     "city": "서울",
     "district": "강남구",
     "approx": false
    },
-   "kakaoValid": null,
+   "kakaoValid": true,
    "updated": "",
    "images": [],
    "videos": [],
@@ -2761,11 +2972,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 67
+     "row": 72
     }
    ],
    "rows": [
-    67
+    72
    ],
    "flags": [],
    "dupes": [],
@@ -2781,18 +2992,18 @@ window.KTRIP_DATA = {
   {
    "id": "se7f76102",
    "nameZh": "休家咖啡廳",
-   "nameKo": "카페 휴가",
+   "nameKo": "휴가",
    "region": "首爾江南區（論峴洞）",
    "area": "首爾",
    "cost": "一人~₩6,000–₩15,000",
    "addressKo": "서울 강남구 논현로119길 16",
-   "kakaoUrl": "",
+   "kakaoUrl": "https://place.map.kakao.com/264892996",
    "loc": {
     "city": "서울",
     "district": "강남구",
     "approx": false
    },
-   "kakaoValid": null,
+   "kakaoValid": true,
    "updated": "",
    "images": [],
    "videos": [],
@@ -2809,64 +3020,17 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 68
+     "row": 73
     }
    ],
    "rows": [
-    68
+    73
    ],
    "flags": [],
    "dupes": [],
    "merged": false,
    "categories": [
     "same"
-   ],
-   "groups": [
-    "bts"
-   ]
-  },
-  {
-   "id": "sa0ab446b",
-   "nameZh": "Laundry Pizza",
-   "nameKo": "런드리피자",
-   "region": "首爾江南區（驛三洞）",
-   "area": "首爾",
-   "cost": "一人~₩10,000–₩20,000",
-   "addressKo": "서울 강남구 봉은사로4길 22",
-   "kakaoUrl": "",
-   "loc": {
-    "city": "서울",
-    "district": "강남구",
-    "approx": false
-   },
-   "kakaoValid": null,
-   "updated": "",
-   "images": [],
-   "videos": [],
-   "members": [],
-   "links": [
-    {
-     "group": "bts",
-     "type": "《LY 承 'Her'》專輯概念照拍攝地",
-     "note": "",
-     "source": "",
-     "cost": "一人~₩10,000–₩20,000",
-     "categories": [
-      "mv"
-     ],
-     "typePending": false,
-     "relation": "",
-     "row": 69
-    }
-   ],
-   "rows": [
-    69
-   ],
-   "flags": [],
-   "dupes": [],
-   "merged": false,
-   "categories": [
-    "mv"
    ],
    "groups": [
     "bts"
@@ -2880,13 +3044,13 @@ window.KTRIP_DATA = {
    "area": "首爾",
    "cost": "免費",
    "addressKo": "서울 강남구 압구정로 407",
-   "kakaoUrl": "",
+   "kakaoUrl": "https://place.map.kakao.com/26621895",
    "loc": {
     "city": "서울",
     "district": "강남구",
     "approx": false
    },
-   "kakaoValid": null,
+   "kakaoValid": true,
    "updated": "",
    "images": [],
    "videos": [],
@@ -2903,11 +3067,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": true,
      "relation": "公開的偶像主題地標",
-     "row": 70
+     "row": 75
     }
    ],
    "rows": [
-    70
+    75
    ],
    "flags": [
     "類型待確認"
@@ -2952,11 +3116,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 72
+     "row": 77
     }
    ],
    "rows": [
-    72
+    77
    ],
    "flags": [],
    "dupes": [],
@@ -2999,11 +3163,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 74
+     "row": 79
     }
    ],
    "rows": [
-    74
+    79
    ],
    "flags": [],
    "dupes": [],
@@ -3046,11 +3210,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 75
+     "row": 80
     }
    ],
    "rows": [
-    75
+    80
    ],
    "flags": [],
    "dupes": [],
@@ -3093,11 +3257,11 @@ window.KTRIP_DATA = {
      ],
      "typePending": false,
      "relation": "",
-     "row": 76
+     "row": 81
     }
    ],
    "rows": [
-    76
+    81
    ],
    "flags": [],
    "dupes": [],

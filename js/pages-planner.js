@@ -15,9 +15,15 @@
     return d;
   }
   const saveDraft = (d) => KT.save("draft", d);
-  const getResults = () => KT.load("results", null);
+  /* Excel 更新後，舊行程裡可能有已改名或刪除的景點：讀取時先拿掉，避免頁面出錯 */
+  const cleanPlan = (p) => {
+    if (p && Array.isArray(p.days)) p.days.forEach((d) => { if (Array.isArray(d.stops)) d.stops = d.stops.filter((id) => data.spotById[id]); });
+    if (p && Array.isArray(p.leftovers)) p.leftovers = p.leftovers.filter((l) => l && data.spotById[l.id]);
+    return p;
+  };
+  const getResults = () => { const r = KT.load("results", null); if (r && Array.isArray(r.plans)) r.plans.forEach(cleanPlan); return r; };
   const saveResults = (r) => KT.save("results", r);
-  const getTrips = () => (KT.load("myTrips", []) || []).filter((t) => t && t.plan && t.input);
+  const getTrips = () => (KT.load("myTrips", []) || []).filter((t) => t && t.plan && t.input).map((t) => (cleanPlan(t.plan), t));
   const saveTrips = (t) => KT.save("myTrips", t);
   KT.myTripCount = () => getTrips().length;
 
@@ -118,7 +124,7 @@
         <h2>想去哪些團體的景點？<span class="muted small" style="font-weight:400">可以複選</span></h2>
         <div class="pick-grid">${data.groups.map((g) => {
           const on = d.groups.includes(g.id), n = routable(g.id), all = data.spots.filter((s) => s.groups.includes(g.id)).length;
-          return `<button type="button" class="pick-card${on ? " on" : ""}" data-g="${g.id}" aria-pressed="${on}"><span class="pc-check">${on ? "✓" : ""}</span><b>${esc(g.name)}</b><span>${n} 個可排入行程的景點${all > n ? `<br><small>另有 ${all - n} 個缺地址</small>` : ""}</span></button>`;
+          return `<button type="button" class="pick-card${on ? " on" : ""}" data-g="${g.id}" aria-pressed="${on}"><span class="pc-check">${on ? "✓" : ""}</span><b>${esc(g.name)}</b><span>${n} 個可排入行程的景點${all > n ? `<br><small>另有 ${all - n} 個暫時無法排入</small>` : ""}</span></button>`;
         }).join("")}</div>
         <p class="muted small" style="margin-top:14px">之後在 Excel 新增團體並重新轉檔，這裡會自動出現。</p>
       </section>`;
@@ -292,7 +298,7 @@
           <p>${esc(gnames)}・${inp.days} 天 ${inp.days - 1} 夜・${inp.people} 人${inp.start ? "・" + KT.dateLabel(inp.start) + " 出發" : ""}${bk ? `・預算每人約 ${won(bk)}（${twd(bk)}）${inp.budget.includesFlight ? "，含機票" : "，不含機票"}` : "・未設定預算"}</p></div>
         <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn btn-ghost" href="#/plan?step=1">修改條件</a><button class="btn btn-soft" id="regen">重新產生</button></div>
       </div>
-      ${unr.length ? `<div class="notice" style="margin-bottom:16px">${icon("alert")}<span>${unr.length} 個景點在 Excel 沒有地址與區域，無法排入路線：${esc(unr.map((s) => s.nameZh).join("、"))}。</span></div>` : ""}
+      ${unr.length ? `<div class="notice" style="margin-bottom:16px">${icon("alert")}<span>${unr.length} 個景點缺地址，或所在地區（例如大邱）的交通資訊尚未整理，暫時無法排入路線：${esc(unr.map((s) => s.nameZh).join("、"))}。</span></div>` : ""}
       <div class="plan-grid">${res.plans.map(card).join("")}</div>
       <section class="section">
         <div class="section-head"><div><h2>方案比較表</h2><p>金額為韓元，依參考資料估算</p></div></div>

@@ -98,7 +98,7 @@
 
   /* ---------- 收藏（localStorage） ---------- */
   let favs = KT.load("favorites", []);
-  favs = favs.filter((x) => x && x.id);
+  favs = favs.filter((x) => x && x.id && (!KT.data || !KT.data.spotById || KT.data.spotById[x.id]));
   KT.favs = () => favs.slice();
   KT.isFav = (id) => favs.some((f) => f.id === id);
   KT.toggleFav = function (id) {
