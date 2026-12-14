@@ -74,7 +74,7 @@
    "id": "nmixx",
    "name": "NMIXX",
    "order": 5,
-   "count": 2,
+   "count": 5,
    "members": []
   },
   {
@@ -95,14 +95,14 @@
    "id": "itzy",
    "name": "ITZY",
    "order": 8,
-   "count": 1,
+   "count": 5,
    "members": []
   },
   {
    "id": "ive",
    "name": "IVE",
    "order": 9,
-   "count": 3,
+   "count": 9,
    "members": []
   }
  ],
@@ -2286,19 +2286,34 @@
      "typePending": false,
      "relation": "",
      "row": 52
+    },
+    {
+     "group": "itzy",
+     "type": "公司",
+     "note": "",
+     "source": "",
+     "cost": "免費",
+     "categories": [
+      "official"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 77
     }
    ],
    "rows": [
-    52
+    52,
+    77
    ],
    "flags": [],
    "dupes": [],
-   "merged": false,
+   "merged": true,
    "categories": [
     "official"
    ],
    "groups": [
-    "nmixx"
+    "nmixx",
+    "itzy"
    ]
   },
   {
@@ -2345,12 +2360,12 @@
      ],
      "typePending": false,
      "relation": "",
-     "row": 59
+     "row": 60
     }
    ],
    "rows": [
     53,
-    59
+    60
    ],
    "flags": [],
    "dupes": [],
@@ -2362,6 +2377,168 @@
    "groups": [
     "nmixx",
     "day6"
+   ]
+  },
+  {
+   "id": "s1eef6184",
+   "nameZh": "BEIDELLI 聖水旗艦店",
+   "nameKo": "베이델리",
+   "region": "首爾特別市城東區",
+   "area": "首爾",
+   "cost": "免費逛店（服飾約 ₩20,000～₩80,000）",
+   "addressKo": "서울 성동구 연무장길 103 1층",
+   "kakaoUrl": "https://place.map.kakao.com/1649625124",
+   "loc": {
+    "city": "서울",
+    "district": "성동구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "nmixx",
+     "type": "成員代言 / 團綜造訪",
+     "note": "Kyujin 擔任品牌模特兒並出席開幕活動，Haewon、Jiwoo、Kyujin 亦曾於 YouTube 節目中到此挑選穿搭",
+     "source": "",
+     "cost": "免費逛店（服飾約 ₩20,000～₩80,000）",
+     "categories": [
+      "variety",
+      "same"
+     ],
+     "typePending": true,
+     "relation": "新的類型寫法，依關鍵字自動歸類，請確認",
+     "row": 54
+    }
+   ],
+   "rows": [
+    54
+   ],
+   "flags": [
+    "類型待確認"
+   ],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "variety",
+    "same"
+   ],
+   "groups": [
+    "nmixx"
+   ]
+  },
+  {
+   "id": "s0daea031",
+   "nameZh": "樂天世界冒險樂園",
+   "nameKo": "롯데월드 어드벤처",
+   "region": "首爾松坡區蠶室洞",
+   "area": "首爾",
+   "cost": "成人₩64,000–₩67,000、青少年₩58,000、兒童／敬老₩50,000",
+   "addressKo": "서울 송파구 올림픽로 240",
+   "kakaoUrl": "https://place.map.kakao.com/27560699",
+   "loc": {
+    "city": "서울",
+    "district": "송파구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "nmixx",
+     "type": "團綜拍攝地",
+     "note": "《PICK NMIXX - NMIXX 的圖畫日記 Ep.6》全員穿著校服遊玩與拍攝的遊樂園",
+     "source": "",
+     "cost": "成人₩64,000–₩67,000、青少年₩58,000、兒童／敬老₩50,000",
+     "categories": [
+      "variety"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 55
+    },
+    {
+     "group": "ive",
+     "type": "團綜拍攝地",
+     "note": "《1,2,3 IVE 外傳 with 樂天世界》成員在此逛周邊店、搭「法國大革命」雲霄飛車並於城堡前合影",
+     "source": "",
+     "cost": "成人₩64,000–₩67,000、青少年₩58,000、兒童／敬老₩50,000",
+     "categories": [
+      "variety"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 89
+    }
+   ],
+   "rows": [
+    55,
+    89
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": true,
+   "categories": [
+    "variety"
+   ],
+   "groups": [
+    "nmixx",
+    "ive"
+   ]
+  },
+  {
+   "id": "seb0b1301",
+   "nameZh": "Yless 北村店",
+   "nameKo": "와이레스",
+   "region": "首爾鐘路區三清洞",
+   "area": "首爾",
+   "cost": "商品價格依品項而定",
+   "addressKo": "서울 종로구 북촌로 58",
+   "kakaoUrl": "https://place.map.kakao.com/1215974688",
+   "loc": {
+    "city": "서울",
+    "district": "종로구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "nmixx",
+     "type": "成員綜藝打工地",
+     "note": "Haewon 出演網路綜藝《Workdol（워크돌）》體驗美妝店員一日打工的拍攝店舖",
+     "source": "",
+     "cost": "商品價格依品項而定",
+     "categories": [
+      "variety"
+     ],
+     "typePending": true,
+     "relation": "新的類型寫法，依關鍵字自動歸類，請確認",
+     "row": 56
+    }
+   ],
+   "rows": [
+    56
+   ],
+   "flags": [
+    "類型待確認"
+   ],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "variety"
+   ],
+   "groups": [
+    "nmixx"
    ]
   },
   {
@@ -2395,11 +2572,11 @@
      ],
      "typePending": false,
      "relation": "",
-     "row": 57
+     "row": 58
     }
    ],
    "rows": [
-    57
+    58
    ],
    "flags": [],
    "dupes": [],
@@ -2442,11 +2619,11 @@
      ],
      "typePending": false,
      "relation": "",
-     "row": 58
+     "row": 59
     }
    ],
    "rows": [
-    58
+    59
    ],
    "flags": [],
    "dupes": [],
@@ -2489,11 +2666,11 @@
      ],
      "typePending": false,
      "relation": "",
-     "row": 60
+     "row": 61
     }
    ],
    "rows": [
-    60
+    61
    ],
    "flags": [],
    "dupes": [],
@@ -2536,11 +2713,11 @@
      ],
      "typePending": false,
      "relation": "",
-     "row": 62
+     "row": 63
     }
    ],
    "rows": [
-    62
+    63
    ],
    "flags": [],
    "dupes": [],
@@ -2583,11 +2760,11 @@
      ],
      "typePending": true,
      "relation": "粉絲主題店，並非成員親自造訪",
-     "row": 63
+     "row": 64
     }
    ],
    "rows": [
-    63
+    64
    ],
    "flags": [
     "類型待確認"
@@ -2632,11 +2809,11 @@
      ],
      "typePending": true,
      "relation": "Excel 未寫明與偶像的關聯",
-     "row": 64
+     "row": 65
     }
    ],
    "rows": [
-    64
+    65
    ],
    "flags": [
     "類型待確認"
@@ -2681,11 +2858,11 @@
      ],
      "typePending": false,
      "relation": "",
-     "row": 65
+     "row": 66
     }
    ],
    "rows": [
-    65
+    66
    ],
    "flags": [],
    "dupes": [],
@@ -2728,11 +2905,11 @@
      ],
      "typePending": true,
      "relation": "粉絲紀念地點，並非成員親自造訪",
-     "row": 66
+     "row": 67
     }
    ],
    "rows": [
-    66
+    67
    ],
    "flags": [
     "類型待確認"
@@ -3066,11 +3243,11 @@
      ],
      "typePending": true,
      "relation": "公開的偶像主題地標",
-     "row": 75
+     "row": 74
     }
    ],
    "rows": [
-    75
+    74
    ],
    "flags": [
     "類型待確認"
@@ -3115,17 +3292,162 @@
      ],
      "typePending": false,
      "relation": "",
-     "row": 77
+     "row": 76
     }
    ],
    "rows": [
-    77
+    76
    ],
    "flags": [],
    "dupes": [],
    "merged": false,
    "categories": [
     "same"
+   ],
+   "groups": [
+    "itzy"
+   ]
+  },
+  {
+   "id": "sb5505033",
+   "nameZh": "西京大學 會議廳",
+   "nameKo": "서경대학교 본관 컨벤션홀",
+   "region": "首爾城北區貞陵洞",
+   "area": "首爾",
+   "cost": "免費參觀校園戶外區",
+   "addressKo": "서울 성북구 서경로 124 (정릉동, 서경대학교 본관 8층)",
+   "kakaoUrl": "https://place.map.kakao.com/7946584",
+   "loc": {
+    "city": "서울",
+    "district": "성북구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "itzy",
+     "type": "官方舞台影片拍攝地",
+     "note": "TZY 與 MTV 合作拍攝《Fresh out LIVE》〈Not Shy〉與〈WANNABE〉大型舞蹈練習室版本舞台的取景場地",
+     "source": "",
+     "cost": "免費參觀校園戶外區",
+     "categories": [
+      "official"
+     ],
+     "typePending": true,
+     "relation": "新的類型寫法，依關鍵字自動歸類，請確認",
+     "row": 78
+    }
+   ],
+   "rows": [
+    78
+   ],
+   "flags": [
+    "類型待確認"
+   ],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "official"
+   ],
+   "groups": [
+    "itzy"
+   ]
+  },
+  {
+   "id": "s40dbad21",
+   "nameZh": "漢方振興中心",
+   "nameKo": "서울한방진흥센터",
+   "region": "首爾東問大區祭基",
+   "area": "首爾",
+   "cost": "博物館門票 ₩1,000（藥草足浴體驗另計）",
+   "addressKo": "서울 동대문구 약령중앙로 26 1층",
+   "kakaoUrl": "https://place.map.kakao.com/44316384",
+   "loc": {
+    "city": "서울",
+    "district": "동대문구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "itzy",
+     "type": "Vlog 造訪地點",
+     "note": "Lia 與 Ryujin 一起體驗藥草足浴與韓方茶飲",
+     "source": "",
+     "cost": "博物館門票 ₩1,000（藥草足浴體驗另計）",
+     "categories": [
+      "same"
+     ],
+     "typePending": true,
+     "relation": "新的類型寫法，依關鍵字自動歸類，請確認",
+     "row": 79
+    }
+   ],
+   "rows": [
+    79
+   ],
+   "flags": [
+    "類型待確認"
+   ],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "itzy"
+   ]
+  },
+  {
+   "id": "s6687e650",
+   "nameZh": "Stay Walden 濟州民宿",
+   "nameKo": "스테이 월든",
+   "region": "濟州特別自治道西歸浦市河源洞",
+   "area": "濟州",
+   "cost": "住宿依房型/淡旺季約 ₩150,000～₩350,000 / 晚（僅限住客）",
+   "addressKo": "제주특별자치도 서귀포시 하원북로35번길 21",
+   "kakaoUrl": "https://place.map.kakao.com/575494561",
+   "loc": {
+    "city": "서귀포시",
+    "district": "",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "itzy",
+     "type": "團綜拍攝地",
+     "note": "團綜《ITZY Cozy House》五位成員在濟州島經營民宿時的實際拍攝地",
+     "source": "",
+     "cost": "住宿依房型/淡旺季約 ₩150,000～₩350,000 / 晚（僅限住客）",
+     "categories": [
+      "variety"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 80
+    }
+   ],
+   "rows": [
+    80
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "variety"
    ],
    "groups": [
     "itzy"
@@ -3162,11 +3484,11 @@
      ],
      "typePending": false,
      "relation": "",
-     "row": 79
+     "row": 82
     }
    ],
    "rows": [
-    79
+    82
    ],
    "flags": [],
    "dupes": [],
@@ -3209,11 +3531,11 @@
      ],
      "typePending": false,
      "relation": "",
-     "row": 80
+     "row": 83
     }
    ],
    "rows": [
-    80
+    83
    ],
    "flags": [],
    "dupes": [],
@@ -3256,17 +3578,252 @@
      ],
      "typePending": false,
      "relation": "",
-     "row": 81
+     "row": 84
     }
    ],
    "rows": [
-    81
+    84
    ],
    "flags": [],
    "dupes": [],
    "merged": false,
    "categories": [
     "same"
+   ],
+   "groups": [
+    "ive"
+   ]
+  },
+  {
+   "id": "sd530dee0",
+   "nameZh": "原形㐦",
+   "nameKo": "원형들",
+   "region": "首爾特別市中區",
+   "area": "首爾",
+   "cost": "飲品/蛋糕約 ₩6,000～₩12,000",
+   "addressKo": "서울 중구 창경궁로1길 38 4층",
+   "kakaoUrl": "https://place.map.kakao.com/139472318",
+   "loc": {
+    "city": "서울",
+    "district": "중구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "ive",
+     "type": "成員愛店",
+     "note": "張員瑛私下造訪，招牌為香菜奶油蛋糕與粉紅蒔蘿蛋糕",
+     "source": "",
+     "cost": "飲品/蛋糕約 ₩6,000～₩12,000",
+     "categories": [
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 85
+    }
+   ],
+   "rows": [
+    85
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "ive"
+   ]
+  },
+  {
+   "id": "sdadd43a1",
+   "nameZh": "Cafe Layered",
+   "nameKo": "레이어드 안국",
+   "region": "首爾特別市鐘路區",
+   "area": "首爾",
+   "cost": "司康/蛋糕約 ₩5,200～₩8,500",
+   "addressKo": "서울 종로구 북촌로2길 2-3 1층",
+   "kakaoUrl": "https://place.map.kakao.com/826692169",
+   "loc": {
+    "city": "서울",
+    "district": "종로구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "ive",
+     "type": "成員愛店",
+     "note": "",
+     "source": "",
+     "cost": "司康/蛋糕約 ₩5,200～₩8,500",
+     "categories": [
+      "same"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 86
+    }
+   ],
+   "rows": [
+    86
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "same"
+   ],
+   "groups": [
+    "ive"
+   ]
+  },
+  {
+   "id": "s5b7feef9",
+   "nameZh": "春川三岳山湖水纜車",
+   "nameKo": "춘천삼악산호수케이블카",
+   "region": "江原特別自治道春川市三川洞",
+   "area": "江原道",
+   "cost": "成人來回一般車廂 ₩23,000 / 水晶車廂 ₩28,000",
+   "addressKo": "강원특별자치도 춘천시 스포츠타운길 245",
+   "kakaoUrl": "https://place.map.kakao.com/1147568611",
+   "loc": {
+    "city": "춘천시",
+    "district": "",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "ive",
+     "type": "節目拍攝地",
+     "note": "IVE 全員出演旅遊節目《兩天偶夜》體驗搭乘",
+     "source": "",
+     "cost": "成人來回一般車廂 ₩23,000 / 水晶車廂 ₩28,000",
+     "categories": [
+      "variety"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 87
+    }
+   ],
+   "rows": [
+    87
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "variety"
+   ],
+   "groups": [
+    "ive"
+   ]
+  },
+  {
+   "id": "sd09eead5",
+   "nameZh": "樂天世界塔 Seoul Sky",
+   "nameKo": "서울스카이",
+   "region": "首爾松坡區新川洞",
+   "area": "首爾",
+   "cost": "觀景台成人門票 ₩31,000",
+   "addressKo": "서울 송파구 올림픽로 300 롯데월드타워 지하1-2층, 117-123층",
+   "kakaoUrl": "https://place.map.kakao.com/680691609",
+   "loc": {
+    "city": "서울",
+    "district": "송파구",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "ive",
+     "type": "MV 拍攝地",
+     "note": "IVE 登上 123 樓（555 公尺高空）拍攝 MV",
+     "source": "",
+     "cost": "觀景台成人門票 ₩31,000",
+     "categories": [
+      "mv"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 88
+    }
+   ],
+   "rows": [
+    88
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "mv"
+   ],
+   "groups": [
+    "ive"
+   ]
+  },
+  {
+   "id": "sf72811f6",
+   "nameZh": "坡州韓屋村 薩林採民宿",
+   "nameKo": "한옥펜션살림채",
+   "region": "京畿道坡州市松村洞",
+   "area": "京畿道",
+   "cost": "住宿依房型/人數約 ₩120,000～₩800,000 起 / 晚",
+   "addressKo": "경기 파주시 소라지로327번길 126-21",
+   "kakaoUrl": "https://place.map.kakao.com/1546109445",
+   "loc": {
+    "city": "파주시",
+    "district": "",
+    "approx": false
+   },
+   "kakaoValid": true,
+   "updated": "",
+   "images": [],
+   "videos": [],
+   "members": [],
+   "links": [
+    {
+     "group": "ive",
+     "type": "團綜拍攝地",
+     "note": "",
+     "source": "",
+     "cost": "住宿依房型/人數約 ₩120,000～₩800,000 起 / 晚",
+     "categories": [
+      "variety"
+     ],
+     "typePending": false,
+     "relation": "",
+     "row": 90
+    }
+   ],
+   "rows": [
+    90
+   ],
+   "flags": [],
+   "dupes": [],
+   "merged": false,
+   "categories": [
+    "variety"
    ],
    "groups": [
     "ive"
