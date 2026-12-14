@@ -93,7 +93,8 @@ def area_of(region, address):
 
 
 REGION_CITY = {"巨濟": "거제시", "水原": "수원시", "順天": "순천시", "江陵": "강릉시", "濟州": "제주시",
-               "平昌": "평창군", "禮山": "예산군", "東海": "동해시", "三陟": "삼척시", "龍仁": "용인시", "釜山": "부산"}
+               "平昌": "평창군", "禮山": "예산군", "東海": "동해시", "三陟": "삼척시", "龍仁": "용인시", "釜山": "부산",
+               "大邱": "대구", "春川": "춘천시", "坡州": "파주시"}
 
 
 def locate(address, region):
@@ -105,6 +106,9 @@ def locate(address, region):
     m = re.search(r"부산(?:광역시)?\s+(\S+구)", a)
     if m:
         return {"city": "부산", "district": m.group(1), "approx": False}
+    m = re.search(r"대구(?:광역시)?\s+(\S+구|\S+군)", a)
+    if m:
+        return {"city": "대구", "district": m.group(1), "approx": False}
     for m in re.finditer(r"(\S+?[시군])(?=\s|$)", a):
         c = m.group(1)
         if "특별" not in c and "광역" not in c and "통합" not in c:

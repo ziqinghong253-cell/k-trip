@@ -444,7 +444,7 @@
               <div class="field"><label for="lArea">換住宿區域</label><select id="lArea">${lodgingOpts}</select></div>
               <div class="field"><label for="lTier">住宿等級</label><select id="lTier"><option value="low"${plan.tier === "low" ? " selected" : ""}>平價</option><option value="mid"${plan.tier === "mid" ? " selected" : ""}>中價位</option></select></div>
             </div>
-            <p class="muted small" style="margin-top:8px">具體飯店與即時價格請在訂房網站查詢。首爾以外過夜時，釜山、江陵、濟州的住宿已估算；巨濟、順天尚未整理。</p>
+            <p class="muted small" style="margin-top:8px">具體飯店與即時價格請在訂房網站查詢。首爾以外過夜時，釜山、江陵、濟州的住宿已估算；巨濟、順天、大邱、春川、坡州尚未整理。</p>
           </section>
           <section class="panel">
             <h2>${icon("map")}地圖與實用設施</h2>

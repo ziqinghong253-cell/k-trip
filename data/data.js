@@ -797,7 +797,11 @@ window.KTRIP_DATA = {
    "cost": "0",
    "addressKo": "대구광역시 동구 화랑로 일대",
    "kakaoUrl": "https://kko.to/TWuQo05WGx",
-   "loc": null,
+   "loc": {
+    "city": "대구",
+    "district": "동구",
+    "approx": false
+   },
    "kakaoValid": true,
    "updated": "",
    "images": [],
